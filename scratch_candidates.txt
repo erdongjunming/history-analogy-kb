@@ -1,0 +1,181 @@
+==== global-ai-anxiety-and-technological-unem-2023 | ChatGPT引发的全球AI失业焦虑 | 2023 |  | 全球 | ChatGPT发布后，生成式AI展现出写代码、写策划、写小说、绘画等能力，引发白领岗位被大规模替代的担忧。 ====
+reaction_types: ["舆论发酵", "投票"]  intensity: 3
+trigger: ChatGPT发布后，生成式AI展现出写代码、写策划、写小说、绘画等能力，引发白领岗位被大规模替代的担忧。
+actors: ["软件工程师", "原画师与创意工作者", "公关从业者", "自由职业平台写作/编辑从业者", "印度新人工程师"]
+behavioral: Blind用户发起关于年轻软件工程师是否完蛋的投票，获得超过12000票，41.3%投“是”；一个帖子产生近500条回复。某游戏美术外包公司技术总监称公司已裁掉一半原画师。印度工程师帕拉什·哈德开始整夜失眠，伦敦公关从业者克莱尔担忧职业未来。华盛顿大学研究者2023年8月论文显示，ChatGPT发布后全球自由职业平台写作或编辑类从业者数量和收入断崖式下跌。
+emotional: 恐慌,焦虑,担忧
+recorded_by: 混合
+outcome: AI替代担忧扩散为全球性职业焦虑；部分创意与写作/编辑岗位已出现裁员和收入下降，但材料未显示制度性应对或明确胜负。
+mechanism: 生存威胁：生成式AI直接冲击白领技能的可替代性，叠加媒体与社交平台的情绪传染，使从业者对未来收入和职业存续产生普遍焦虑。
+causal_chain: {"trigger": "ChatGPT发布并展示出替代白领任务的能力", "mechanism": "从业者感知到技能贬值和岗位生存威胁，媒体与社交平台放大焦虑", "reaction": "工程师投票、发帖讨论，创意与写作从业者担忧失业，部分公司裁减原画师", "outcome": "全球性AI焦虑蔓延，部分岗位数量和收入下降，但未见制度性结果"}
+sources: [{"title": "Software Engineers Are Panicking About Being Replaced by AI (Business Insider)", "url": "https://www.businessinsider.com/software-engineers-tech-panicking-golden-age-over-chatgpt-ai-blind-2023-4", "type": "web"}, {"title": "ChatGPT掀起新浪潮，AI焦虑蔓延全球？—科学网", "url": "https://news.sciencenet.cn/htmlnews/2023/4/498936.shtm", "type": "web"}, {"title": "AI狂飙的这一年，我们的工作被取代了多少？—澎湃新闻", "url": "https://www.thepaper.cn/newsDetail_forward_25440475", "type": "web"}]
+credibility: 二手  confidence: 0.86
+
+==== artstation-anti-ai-generated-art-protest-2022 | ArtStation 反 AI 生成图抗议 | 2022 |  |  | ArtStation 未禁止或特别标注 AI 生成图，首页“探索”反复出现 AI 作品，影响真人艺术家曝光度 ====
+reaction_types: ["抗议", "抵制", "舆论发酵"]  intensity: 4
+trigger: ArtStation 未禁止或特别标注 AI 生成图，首页“探索”反复出现 AI 作品，影响真人艺术家曝光度
+actors: ["ArtStation 画师/艺术家", "插画师 Nicholas Kole", "服装设计师 Imogen Chayes", "ArtStation 平台", "Epic Games"]
+behavioral: 艺术家在个人作品集中上传写有“NO TO AI GENERATED IMAGES”的红色禁止 AI 图片；到周三抗议图片占据 ArtStation 热门页；上千名画师联合抵制，不少画师把“禁止投放作品进入AI绘画系统”加入个人简介；Nicholas Kole 和 Imogen Chayes 领头抗议。
+emotional: 愤怒, 焦虑, 不信任
+recorded_by: 媒体
+outcome: ArtStation/Epic Games 作出回应但被指使事态恶化；抗议提升了对 AI 版权与艺术家曝光问题的关注，未见明确制度性胜利，代价是平台社区冲突加剧。
+mechanism: 利益受损与生存威胁：AI 生成图被指学习模仿画作、侵犯版权并削减艺术家投入作品的时间与技巧，且平台未设规则；统一抗议图片使组织成本低、情绪迅速传染。
+causal_chain: {"trigger": "ArtStation 未禁止或标注 AI 生成图，首页大量出现 AI 作品", "mechanism": "艺术家认为 AI 模仿画作侵犯版权并威胁曝光与生计，借统一图片低成本集体表达", "reaction": "上千名画师上传“禁 AI”图片并联合抵制，抗议图片占据热门页", "outcome": "平台回应但争议扩大，艺术家关注度提升，未形成明确制度性解决"}
+sources: [{"title": "Artists stage mass protest against AI-generated artwork on ArtStation - Ars Technica", "url": "https://arstechnica.com/information-technology/2022/12/artstation-artists-stage-mass-protest-against-ai-generated-artwork", "type": "web"}, {"title": "千名画家联合抵制AI绘画 划不清的版权纠纷由谁买单", "url": "https://m.cyol.com/gb/articles/2022-12/16/content_nyY9AwCe3L.html", "type": "web"}, {"title": "藝術家集體抗議AI繪圖攻占ArtStation首頁 Epic Games安撫不成反越演越烈 | udn遊戲角落", "url": "https://game.udn.com/game/story/122089/6840587", "type": "web"}, {"title": "Artists Are Revolting Against AI Art on ArtStation", "url": "https://vice.com/en/article/artists-are-revolt-against-ai-art-on-artstation", "type": "web"}, {"title": "ArtStation 站上爆發反 AI 生成圖抗議潮", "url": "https://inside.com.tw/article/30171-artstation-no-to-ai", "type": "web"}, {"title": "ArtStation Responds To AI Controversy, Makes Things Worse", "url": "https://kotaku.com/artstation-ai-art-generated-image-protest-controversy-1849895978", "type": "web"}]
+credibility: 二手  confidence: 0.9
+
+==== luddite-movement-1811 | 卢德运动 | 1811 | 1816 | 英国 | 纺织机械（如宽幅织机）替代手工织工并压低工资，叠加贸易与金融危机 ====
+reaction_types: ["骚乱", "抗议", "集会"]  intensity: 4
+trigger: 纺织机械（如宽幅织机）替代手工织工并压低工资，叠加贸易与金融危机
+actors: ["框架针织工", "纺织手工工人", "卢德分子", "雇主/袜商", "地方政府与军队"]
+behavioral: 1811年2月至3月初，诺丁汉郡阿诺德的框架针织工闯入作坊拆走jack-wires，放入教堂作‘人质’；3月11日大批针织工在诺丁汉市场集会抱怨雇佣条件，当晚在阿诺德毁坏约60台织袜机；11月10日夜袭击Bulwell的Hollingworth住宅，毁坏所有宽幅织机及家具，未动标准织机；1812年一支卢德派队伍被雇主Horsfall下令射杀，Horsfall随后遭报复杀害；1813年约克大审判导致多人被绞死和流放。
+emotional: 愤怒、焦虑、不信任
+recorded_by: 混合
+outcome: 运动遭严厉镇压，许多人被绞死或流放；机器化未停止，工人诉求未实现，但‘卢德派’一词延续为反对技术变革的代称。
+mechanism: 利益受损/生存威胁：新机械和廉价女工替代男性手工劳动，工资与就业受威胁，且雇主拒绝恢复计件工资等诉求，促使工人以破坏机器和威胁信施压。
+causal_chain: {"trigger": "纺织机械替代手工劳动并压低工资，叠加经济与贸易危机", "mechanism": "工人就业与收入受直接威胁，组织小规模夜间行动成本较低，破坏机器成为施压手段", "reaction": "框架针织工集会、破坏织机、袭击雇主住宅并发送威胁信", "outcome": "政府严厉镇压，运动失败，多人被绞死或流放，机器化继续推进"}
+sources: [{"title": "Luddism, Machine-Breaking and the Swing Riots", "url": "https://journals.openedition.org/rfcb/12984", "type": "web"}, {"title": "Luddite | Industrial Revolution, Machine-Breaking, Protest Movement | Britannica", "url": "https://www.britannica.com/event/Luddite", "type": "web"}, {"title": "200余年前，他们被机器取代", "url": "https://zqb.cyol.com/html/2024-11/06/nw.D110000zgqnb_20241106_2-05.htm", "type": "web"}, {"title": "Why did the Luddites protest? - Source 2 - The National Archives", "url": "https://www.nationalarchives.gov.uk/education/resources/why-did-the-luddites-protest/why-did-the-luddites-protest-source-2", "type": "web"}]
+credibility: 学术  confidence: 0.9
+
+==== disappearance-of-typist-and-secretary-jo-1970 | 计算机普及导致打字员与秘书岗位消失 | 1970 | 2010 | 美国 | 文字处理器和个人电脑普及，使白领可以自行打字、改稿和排版，专职打字员与秘书的工作被技术替代。 ====
+reaction_types: []  intensity: 1
+trigger: 文字处理器和个人电脑普及，使白领可以自行打字、改稿和排版，专职打字员与秘书的工作被技术替代。
+actors: ["打字员", "秘书", "办公室白领", "计算机/软件技术提供方"]
+behavioral: 1980年美国有超过100万名打字员和速记员；到2010年，打字员岗位从约31万个降到约6万个，减少81%，秘书岗位从146万个降到51万个，减少65%；1985年至2000年，打字员岗位减少超过80%。
+emotional: None
+recorded_by: 混合
+outcome: 打字员和秘书岗位大幅减少，打字成为职场普遍掌握的技能，专职打字员职业逐渐萎缩乃至消失；效率提升来自电脑替代人工。
+mechanism: 技术替代：个人电脑和文字处理软件把誊写、改稿、排版等基础文书工作转为白领自助完成，直接压缩专职打字员和秘书的岗位需求。
+causal_chain: {"trigger": "文字处理器和个人电脑进入办公室并普及", "mechanism": "重复性文书工作被电脑和软件自动化，白领自行完成打字排版", "reaction": "专职打字员、秘书岗位需求持续萎缩", "outcome": "打字员岗位减少约81%、秘书岗位减少约65%，职业逐步消失"}
+sources: [{"title": "微软的裁员史，也是半个世纪的技术变迁史-新闻频道-和讯网", "url": "http://news.hexun.com/2026-10-30/225201251.html", "type": "web"}, {"title": "四次技术变革对人们的启示_风闻", "url": "https://user.guancha.cn/main/content?id=1704718", "type": "web"}, {"title": "计算机时代，人们是怎么过来的 - 庭安", "url": "https://wxcw.top/articles/computer-age", "type": "web"}, {"title": "打字员", "url": "https://baike.baidu.com/item/%E6%89%93%E5%AD%97%E5%91%98/599451", "type": "web"}, {"title": "王晨曦：AI对职业结构的“破坏性”重塑和中国可能的机遇 | 前海国际事务研究院", "url": "https://qiia.org/zh-hans/node/1680", "type": "web"}, {"title": "微软的裁员史，也是半个世纪的技术变迁史_腾讯新闻", "url": "https://news.qq.com/rain/a/20261030A0B6PG00", "type": "web"}]
+credibility: 二手  confidence: 0.9
+
+==== 2023-sag-aftra-strike-2023 | 2023年美国演员工会大罢工 | 2023 | 2023 | 美国 | 流媒体平台削减演员重播分成，制片方使用AI等新技术复制演员肖像生成虚拟演员，引发合同纠纷。 ====
+reaction_types: ["罢工", "投票", "抗议"]  intensity: 5
+trigger: 流媒体平台削减演员重播分成，制片方使用AI等新技术复制演员肖像生成虚拟演员，引发合同纠纷。
+actors: ["美国演员工会（SAG-AFTRA）成员", "美国电影电视制作人联盟（AMPTP）", "美国编剧工会（WGA）"]
+behavioral: 代表16万电视和广播艺人的SAG-AFTRA在谈判无法达成协议后经投票决定于2023年7月罢工；WGA也与演员工会形成双重罢工；罢工持续数月后，WGA成员以99%同意率批准新合约，SAG-AFTRA以86%内部同意率结束抗争。
+emotional: 愤怒、不信任、焦虑
+recorded_by: 混合
+outcome: 工会与制片方达成新合约并获成员高票批准，出现针对AI语音克隆等使用规则；代价是数月罢工与停工。
+mechanism: 利益受损与生存威胁：演员既面临流媒体重播分成被削减的收入损失，又面临AI复制肖像和声音带来的技术替代威胁，因而通过工会集体行动提高谈判筹码。
+causal_chain: {"trigger": "流媒体分成削减与制片方使用AI复制演员肖像/声音", "mechanism": "演员收入利益受损并感知到技术替代的生存威胁，工会组织集体谈判与罢工", "reaction": "SAG-AFTRA于2023年7月罢工，并与WGA形成双重罢工", "outcome": "双方达成新合约，成员高票批准，并出现AI使用与语音克隆规则"}
+sources: [{"title": "美国演员工会两次罢工中的数字演员争议与中国启示", "url": "https://www.kingandwood.com/cn/zh/insights/latest-thinking/disputes-over-digital-replica-in-hollywood-actors-union-strikes.html", "type": "web"}, {"title": "好莱坞与人工智能：SAG-AFTRA首席谈判代表的五个问题", "url": "https://cn.weforum.org/stories/emerging-technologies/ai-hollywood-strike-sag-aftra-technology", "type": "web"}, {"title": "2023年美国演员工会大罢工 - 维基百科", "url": "https://zh.wikipedia.org/zh-hans/2023%E5%B9%B4%E7%BE%8E%E5%9C%8B%E6%BC%94%E5%93%A1%E5%B7%A5%E6%9C%83%E5%A4%A7%E7%BD%B7%E5%B7%A5", "type": "web"}, {"title": "美國編劇工會與演員工會之雙重罷工——以串流平台與AI為焦點", "url": "https://ai.iias.sinica.edu.tw/wga-sa-aftra-strike/", "type": "web"}, {"title": "好莱坞工会新协议的AI条款与最新进展", "url": "https://www.tiantailaw.com/CN/12371-34161.aspx", "type": "web"}, {"title": "对“AI收割”说不！好莱坞掀起60年来最大规模罢工", "url": "https://wallstreetcn.com/articles/3693420", "type": "web"}]
+credibility: 二手  confidence: 0.9
+
+==== 2023-2023 | 2023年好莱坞编剧与演员工会罢工 | 2023 |  | 美国 | 影视业引入生成式AI并扩大利用串流平台，编剧和演员担忧被AI取代以及重播费、分红等薪酬利益受损。 ====
+reaction_types: ["罢工", "抗议", "请愿", "舆论发酵"]  intensity: 5
+trigger: 影视业引入生成式AI并扩大利用串流平台，编剧和演员担忧被AI取代以及重播费、分红等薪酬利益受损。
+actors: ["美国编剧工会（WGA）", "演员工会（SAG-AFTRA）", "影视制片人联盟（AMPTP）", "美国8500名作家"]
+behavioral: 编剧工会与演员工会发起好莱坞63年来最大罢工；WGA与AMPTP的纠纷持续148天，纠察员举牌抗议用生成式人工智能取代编剧；8500名作家联名抗议AI未经授权使用其作品训练模型；编剧和演员因担忧AI取代工作岗位持续罢工。
+emotional: 焦虑、愤怒、不信任
+recorded_by: 混合
+outcome: WGA与AMPTP结束数月罢工与谈判并达成新协议，协议涵盖生成式人工智能相关条款；代价是持续148天的罢工。
+mechanism: 生存威胁：生成式AI可能取代编剧和演员岗位，串流平台改变重播费与分红，直接损害劳动者收入与职业安全，促使工会组织集体罢工。
+causal_chain: {"trigger": "影视业引入生成式AI并扩大串流平台利用，威胁编剧和演员的岗位与薪酬。", "mechanism": "职业生存威胁与利益受损推动工会组织集体行动。", "reaction": "WGA与SAG-AFTRA罢工、纠察抗议，作家联名抗议AI使用其作品训练模型。", "outcome": "WGA与AMPTP达成包含AI条款的新协议，罢工持续148天。"}
+sources: [{"title": "【Hello World】演員挺編劇！21世紀好萊塢最大罷工：串流與AI如何餓死 ...", "url": "https://www.twreporter.org/a/hello-world-2023-07-19", "type": "web"}, {"title": "编剧大罢工结束近半年，好莱坞不再惧怕人工智能颠覆", "url": "https://www.jiemian.com/article/10854828.html", "type": "web"}, {"title": "AI引发职业焦虑：美国8500名作家联名谴责，好莱坞编剧演员罢工持续", "url": "https://www.huxiu.com/article/4859362.html", "type": "web"}, {"title": "美國編劇工會與演員工會之雙重罷工——以串流平台與AI為焦點", "url": "https://ai.iias.sinica.edu.tw/wga-sa-aftra-strike/", "type": "web"}, {"title": "好莱坞工会新协议的AI条款与最新进展", "url": "https://www.tiantailaw.com/CN/12371-34161.aspx", "type": "web"}, {"title": "2023年美国编剧协会大罢工 - 维基百科", "url": "https://zh.wikipedia.org/zh-hans/2023%E5%B9%B4%E7%BE%8E%E5%9B%BD%E7%BC%96%E5%89%A7%E5%8D%8F%E4%BC%9A%E5%A4%A7%E7%BD%A2%E5%B7%A5", "type": "web"}]
+credibility: 二手  confidence: 0.9
+
+==== 2024-sag-aftra-video-game-voice-actors-s-2024 | 2024年美国视频游戏配音演员因AI罢工 | 2024 |  | 美国 | 游戏公司使用人工智能配音和动作捕捉技术，威胁配音演员职业，且相关AI保护条款谈判18个月未果。 ====
+reaction_types: ["罢工", "抗议", "抵制"]  intensity: 4
+trigger: 游戏公司使用人工智能配音和动作捕捉技术，威胁配音演员职业，且相关AI保护条款谈判18个月未果。
+actors: ["SAG-AFTRA工会配音演员", "动作捕捉演员", "歌手", "舞蹈演员", "电子游戏公司"]
+behavioral: 超过300名好莱坞视频游戏配音演员和动作捕捉演员举行罢工；SAG-AFTRA旗下约2500名与电子游戏行业相关的演职人员于当地时间7月26日正式开启罢工；2024年7月29日视频游戏配音演员因人工智能使用协议问题发起罢工，涉及2600名SAG-AFTRA工会成员；谈判18个月未果；罢工者要求AI保护措施，并呼吁米哈游与SAG-AFTRA签署工会协议。
+emotional: 愤怒,焦虑,不信任
+recorded_by: 媒体
+outcome: None
+mechanism: 主要机制是生存威胁与利益受损：AI被用于配音和动作捕捉，直接威胁演员就业与职业控制权；工会成员通过集体罢工提高谈判筹码，要求合同中加入AI保护条款。
+causal_chain: {"trigger": "游戏公司使用AI配音/动作捕捉并试图以合同允许相关使用，威胁演员职业。", "mechanism": "配音演员面临被AI替代的生存威胁，且长期谈判未能获得AI保护，工会组织集体行动。", "reaction": "SAG-AFTRA成员发起罢工、抗议并呼吁签署工会协议。", "outcome": null}
+sources: [{"title": "好莱坞再次爆发大罢工！配音演员抗议：AI正在抢走我们的工作", "url": "https://www.cls.cn/detail/1752089", "type": "web"}, {"title": "罢工、游行，当游戏演员们面对AI", "url": "https://m.huxiu.com/article/3404861.html", "type": "web"}, {"title": "2024年视频游戏配音演员罢工：人工智能与艺术创作的持续斗争及协议 ...", "url": "https://www.forwardpathway.com/114972", "type": "web"}, {"title": "2024—2025年美國電子遊戲行業罷工", "url": "https://zh.wikipedia.org/wiki/2024%E2%80%942025%E5%B9%B4%E7%BE%8E%E5%9C%8B%E9%9B%BB%E5%AD%90%E9%81%8A%E6%88%B2%E8%A1%8C%E6%A5%AD%E7%BD%B7%E5%B7%A5", "type": "web"}, {"title": "抵制游戏公司AI配音！美国演员工会正式罢工，或影响中国出海二游", "url": "https://news.qq.com/rain/a/20240731A0A8YY00", "type": "web"}, {"title": "谈判18个月未果美国游戏配音演员因AI罢工", "url": "https://i.ifeng.com/c/8bWXN0ubpNS", "type": "web"}]
+credibility: 二手  confidence: 0.9
+
+==== 2024-united-states-east-and-gulf-coast-p-2024 | 2024年美国东海岸和墨西哥湾港口工人大罢工 | 2024 | 2024 | 美国 | 港口方在劳资谈判中推进自动化改造（自动起重机、自动门、集装箱搬运车），同时新劳动合同的工资谈判破裂。 ====
+reaction_types: ["罢工", "抵制", "抗议"]  intensity: 4
+trigger: 港口方在劳资谈判中推进自动化改造（自动起重机、自动门、集装箱搬运车），同时新劳动合同的工资谈判破裂。
+actors: ["国际码头工人协会（ILA）及其约4.5万至4.7万名装卸工会员", "美国海事联盟（港口方/资方）"]
+behavioral: 2024年10月1日凌晨00:01，约4.5万至4.7万名码头工人罢工，关停从缅因州到得克萨斯州的36个港口，这是美国东海岸自1977年以来首次大规模港口罢工；工人举着“机器不会养家，支持ILA工人”等标语，工会留言板写有“自动化伤害家庭：ILA代表就业保护”；工会要求未来6年工资增长77%，并全面禁止使用自动起重机、自动门及集装箱搬运车进行装卸。10月3日，工人接受六年内加薪62%的方案后暂停罢工。
+emotional: 愤怒、焦虑、不信任
+recorded_by: 媒体
+outcome: 劳资双方就工资问题达成初步协议，同意延长主合同至次年1月并继续谈判；工人获得六年内加薪62%的初步承诺，罢工于10月3日暂停，但港口自动化问题仍未解决，成为下一步博弈焦点。代价是全美半数以上集装箱运输停滞，多方面的经济受到冲击。
+mechanism: 生存威胁：工会担心港口自动化会取代码头工人的岗位、砸掉工人的饭碗，因此不仅要求涨薪，还把“全面禁止自动化”作为核心诉求；组织成本低（ILA是既有工会，会员集中且行动同步），使罢工成为可迅速动员的集体行动。
+causal_chain: {"trigger": "港口方推进自动化改造，且新劳动合同的工资谈判破裂", "mechanism": "自动化直接威胁码头工人的就业与生计，既有工会ILA因此降低了组织和动员成本，工人把反对自动化与涨薪绑定为集体诉求", "reaction": "10月1日，36个港口约4.5万名工人罢工，举牌抵制自动化，要求六年内加薪77%并全面禁止自动化设备", "outcome": "10月3日，工人接受加薪62%的初步方案后暂停罢工，主合同延长至次年1月，自动化争议留待后续谈判"}
+sources: [{"title": "国际观察丨港口罢工之争折射美国产业升级之困-新华网", "url": "http://news.cn/20241016/f6cfaad75f494adf88018e445df4e18b/c.html", "type": "web"}, {"title": "美国约4.5万人大罢工 一半国际海运“瘫痪”", "url": "https://caijing.chinadaily.com.cn/a/202410/04/WS66ff238aa310b59111d9c9a6.html", "type": "web"}, {"title": "2024年美国港口罢工", "url": "https://zh.wikipedia.org/zh-hans/2024%E5%B9%B4%E7%BE%8E%E5%9B%BD%E6%B8%AF%E5%8F%A3%E7%BD%A2%E5%B7%A5", "type": "web"}, {"title": "【财经分析】美国港口工人罢工反映长期低效和创新不足", "url": "http://cnfin.com/yw-lb/detail/20241006/4114626_1.html", "type": "web"}, {"title": "美国港口工人大罢工：加薪62%，抵制自动化_腾讯新闻", "url": "https://news.qq.com/rain/a/20241015A00GWL00", "type": "web"}, {"title": "综述丨港口罢工将多方面冲击美国经济-新华网", "url": "http://news.cn/world/20241002/4db394945f2f41b683b7d3684bad9468/c.html", "type": "web"}]
+credibility: 二手  confidence: 0.85
+
+==== involution-and-lying-flat-discourse-amon-2020 | 中国青年“内卷”与“躺平”讨论 | 2020 |  | 中国 | 2020年前后“内卷”成为年度热词、百度贴吧《躺平即是正义》帖文走红，年轻人在网络集中表达对过度竞争和就业生活压力的挫败感。 ====
+reaction_types: ["舆论发酵", "抵制"]  intensity: 4
+trigger: 2020年前后“内卷”成为年度热词、百度贴吧《躺平即是正义》帖文走红，年轻人在网络集中表达对过度竞争和就业生活压力的挫败感。
+actors: ["90后年轻人", "部分00后", "官方媒体"]
+behavioral: 微博上有关“内卷”的热搜话题浏览量超过10亿次，“内卷”入选2020年中国十大年度热词；《躺平即是正义》作者自述通过偶尔打零工和低消费满足基本生活需要，从而避开高强度竞争；年轻人以“躺平”表达对“996”的拒绝和抵制。
+emotional: 挫折感、焦虑、迷茫、不满
+recorded_by: 混合
+outcome: 未明确谁赢；官方媒体对“躺平”讨论表示担忧甚至谴责，年轻人则以降低欲望、退出竞争回应，代价是个人价值实现的焦虑和迷茫持续存在。
+mechanism: 经济转型期行业发展空间受限、竞争白热化，高强度且无效的“内卷”使年轻人就业与生活压力上升、个人价值实现受挫，于是通过降低欲望和退出竞争来缓解生存压力。
+causal_chain: {"trigger": "经济转型期行业空间受限、竞争白热化，“内卷”成为热词", "mechanism": "高强度无效竞争带来就业生活压力与个人价值焦虑，年轻人选择降低欲望、退出竞争以缓解压力", "reaction": "网络大规模讨论“内卷”“躺平”，并表达对“996”的拒绝和抵制", "outcome": "官方媒体担忧甚至谴责，讨论持续，青年焦虑迷茫未解"}
+sources: [{"title": "“内卷”与“躺平”之间挣扎的中国年轻人", "url": "https://bbc.com/zhongwen/simp/chinese-news-57304453", "type": "web"}, {"title": "“内卷”“躺平”：中国年轻一代的新生活观", "url": "https://cn.chinadaily.com.cn/a/202109/01/WS612f23e4a3101e7ce97616bd.html", "type": "web"}, {"title": "客座评论：中国青年的愤怒", "url": "https://dw.com/zh/%E5%AE%A2%E5%BA%A7%E8%AF%84%E8%AE%BA%E4%B8%AD%E5%9B%BD%E9%9D%92%E5%B9%B4%E7%9A%84%E6%84%A4%E6%80%92/a-57798767", "type": "web"}, {"title": "于泽远：“内卷”“躺平”都是浮云", "url": "https://zaobao.com/news/china/story20210531-1150551", "type": "web"}, {"title": "当代年轻人的“躺平”，究竟暴露了什么危机？ | CEIBS", "url": "https://cn.ceibs.edu.cn/new-papers-columns/19507", "type": "web"}, {"title": "为什么越来越多年轻人选择“躺平”？ - 21财经", "url": "https://m.21jingji.com/article/20210602/herald/9fc6cb9beb98513e90d80d6c0db5aeb0.html", "type": "web"}]
+credibility: 二手  confidence: 0.86
+
+==== employment-ice-age-in-japan-1993 | 日本就业冰河期 | 1993 | 2004 | 日本 | 泡沫经济崩溃后，日本企业普遍抑制应届毕业生招聘。 ====
+reaction_types: []  intensity: 1
+trigger: 泡沫经济崩溃后，日本企业普遍抑制应届毕业生招聘。
+actors: ["就业冰河期世代（1993—2004年毕业的高中/大学毕业生）", "日本企业"]
+behavioral: 1993—2004年毕业者在求职时遭遇企业招聘大幅减少；2000年前后，包括大学和高中学历在内，毕业后未能就业者超过10万人；不少人以合同工等非正式员工身份进入40、50岁，收入、储蓄和养老金缴费受到长期影响。
+emotional: 焦虑
+recorded_by: 混合
+outcome: 企业抑制了用工成本，但就业冰河期世代承担长期不稳定就业、低收入、低储蓄和养老金缴费不足的代价，其老年贫困风险成为政治议题。
+mechanism: 利益受损：泡沫崩溃后企业减少新卒录用，青年失去进入正社员轨道的入口；在新卒一括采用制度下，错过应届招聘窗口者长期滞留于非正规雇用。
+causal_chain: {"trigger": "泡沫经济崩溃导致企业抑制新卒采用", "mechanism": "新卒一括采用制度使错过应届招聘者难以转入正社员轨道，长期非正规雇用造成收入、储蓄和养老金缴费受损", "reaction": "青年求职困难、未就业者超过10万人、非正社员化", "outcome": "就业冰河期世代面临长期低收入与老年贫困风险，成为政治议题"}
+sources: [{"title": "就職氷河期とは　1993～2004年、バブル崩壊で採用減 - 日本経済新聞", "url": "https://www.nikkei.com/article/DGXMZO48564580U9A810C1EA2000", "type": "web"}, {"title": "就職氷河は溶けたのか？：雇用と賃金の明暗 | nippon.com", "url": "https://www.nippon.com/ja/articles/-/671", "type": "web"}, {"title": "Retirement Crisis Facing Graduates of Japan’s Lost Decades | Nippon.com", "url": "https://www.nippon.com/en/in-depth/d01155/retirement-crisis-facing-graduates-of-japan%E2%80%99s-lost-decades.html", "type": "web"}, {"title": "就職氷河期とは？　過去のニュースにみる世間の動向や政府の対応：日経ビジネス電子版", "url": "https://business.nikkei.com/atcl/gen/19/00081/072900118", "type": "web"}, {"title": "“就业冰河期世代”及其后续群体面临的老年贫困风险：养老金制度该何去何从 | nippon.com 日本网", "url": "https://www.nippon.com/cn/articles/-/22612", "type": "web"}, {"title": "Scars of the job market “ice-age” | Social Science Japan Journal | Oxford Academic", "url": "https://academic.oup.com/ssjj/article/27/2/133/7727749", "type": "web"}]
+credibility: 二手  confidence: 0.9
+
+==== wapping-dispute-1986 | 沃平争端 | 1986 | 1987 | 英国 | 默多克在沃平秘密建成采用电脑和电子印刷设备的新印刷厂，并计划裁减冗员、摆脱印刷工会对报纸生产的控制。 ====
+reaction_types: ["罢工", "抗议", "集会"]  intensity: 5
+trigger: 默多克在沃平秘密建成采用电脑和电子印刷设备的新印刷厂，并计划裁减冗员、摆脱印刷工会对报纸生产的控制。
+actors: ["鲁珀特·默多克及新闻国际公司", "英国印刷工会", "约6000名报业印刷工人"]
+behavioral: 1986年1月24日谈判破裂后，约6000名英国报业工人发起罢工；工会动员几千工人上街游行，围堵新电脑印刷厂门口，并撕毁当天新印刷出来的报纸；默多克一夜之间将生产体系转移至沃平新厂并解雇罢工者；工会在长达13个月的斗争后接受裁员补偿协议。
+emotional: 愤怒、焦虑、不信任
+recorded_by: 混合
+outcome: 默多克与资方获胜：新电脑印刷设备投入使用并裁减冗员，每年节省约8000万至1亿英镑；工会力量遭到重大削弱，罢工者在13个月后接受裁员补偿；舰队街印刷帝国坍塌，到1989年全国性报纸都离开舰队街。代价是约6000名印刷工人被解雇或失业，工会受挫。
+mechanism: 利益受损与技术替代威胁是主因：新设备使四五百人可做六千人工作，原有印刷工人面临失业；资方又秘密建厂造成信息不对称，工人只能以罢工和围堵抗议。
+causal_chain: {"trigger": "默多克秘密建成采用新技术的沃平印刷厂并推动裁减冗员", "mechanism": "电脑印刷技术替代大量人工，工人面临失业且谈判信息不对称", "reaction": "约6000名印刷工人罢工、游行并围堵新厂，持续13个月", "outcome": "资方转移生产并解雇罢工者，工会最终接受裁员补偿，工会力量被削弱"}
+sources: [{"title": "世俗化是一种选择 _书摘_光明网", "url": "https://gmw.cn/02sz/2006-10/01/content_507032.htm", "type": "web"}, {"title": "舰队街见证英国新闻业变迁", "url": "https://163.com/dy/article/KKGT3I6I0514R9OJ.html", "type": "web"}, {"title": "劳动者的事业：英国工运史", "url": "https://marxist.com/in-the-cause-of-labour-history-british-trade-unionism-cn-simplified/%E5%A4%B1%E8%B4%A5%E7%9A%84%E5%90%8E%E6%9E%9C.htm", "type": "web"}, {"title": "鲁珀特·默多克与瓦平争端：重塑1980年代英国媒体劳资关系", "url": "https://forwardpathway.com/126666", "type": "web"}, {"title": "王凡西、郑超麟来往书信（1986年4月至5月）", "url": "https://marxists.org/chinese/wangfanxi/mia-chinese-wong-zhengchaolin-198604-05.htm", "type": "web"}, {"title": "走进《泰晤士报》 _书摘_光明网", "url": "https://gmw.cn/02sz/2004-10/01/content_159465.htm", "type": "web"}]
+credibility: 学术  confidence: 0.9
+
+==== 1945-new-york-city-elevator-operators-st-1945 | 1945年纽约电梯操作员罢工 | 1945 | 1945 | 美国 | 自动电梯技术已出现，但公众普遍不信任无操作员电梯；1945年9月纽约15000名电梯操作员罢工，导致商业楼宇电梯停运、城市运转受阻。 ====
+reaction_types: ["罢工", "抵制"]  intensity: 3
+trigger: 自动电梯技术已出现，但公众普遍不信任无操作员电梯；1945年9月纽约15000名电梯操作员罢工，导致商业楼宇电梯停运、城市运转受阻。
+actors: ["电梯操作员", "门卫、搬运工、司炉工和维护工人", "商业楼宇业主", "办公人员与乘客", "纽约州州长Thomas E. Dewey"]
+behavioral: 1945年9月24日起，15000名电梯操作员、门卫、搬运工、司炉工和维护工人罢工；超过150万工人在街头或留在家中；邮件和铁路快递停止，联邦税收每天减少800万美元；数百万人无法或不愿爬几十层楼；乘客进入无操作员电梯后看到按钮面板又退出来。
+emotional: 不信任,恐慌,焦虑
+recorded_by: 混合
+outcome: 罢工者在仲裁中获得有利条件，但自动电梯随后推广，电梯操作员这一职业在一代内消失。
+mechanism: 利益受损与信息不对称：自动化直接威胁操作员就业，且该职业工会化程度高，组织罢工成本低；公众缺乏对自动电梯安全性的信任，放大抵制。
+causal_chain: {"trigger": "自动电梯已存在，但公众拒绝无操作员电梯；电梯操作员罢工使纽约商业楼宇停摆。", "mechanism": "自动化威胁操作员生计，工会化职业便于组织罢工；乘客对无操作员电梯的安全信息不足而产生不信任。", "reaction": "15000名操作员及相关工人罢工，超过150万人受影响，邮件、快递和税收受冲击，乘客抵制无操作员电梯。", "outcome": "州长施压并仲裁，条件有利于罢工者；但自动电梯继续推广，电梯操作员职业最终被完全自动化取代。"}
+sources: [{"title": "In 1945, New Yorkers Refused to Ride Elevators Without a Driver", "url": "https://medium.com/@duhanew/in-1945-new-yorkers-refused-to-ride-elevators-without-a-driver-we-are-all-in-that-elevator-now-2b8e7ffa9e0e", "type": "web"}, {"title": "人类曾经也不敢坐电梯_腾讯新闻", "url": "https://view.inews.qq.com/a/20260425A0312100", "type": "web"}, {"title": "Working-Class New York (NYTimes excerpt)", "url": "https://nytimes.com/books/first/f/freeman-newyork.html", "type": "web"}]
+credibility: 二手  confidence: 0.9
+
+==== kong-yiji-literature-2023 | “孔乙己文学”网络迷因 | 2023 |  | 中国 | 2023年中国大陆青年就业压力高、学历贬值，网民以“学历是孔乙己脱不下的长衫”表达困境并引发共鸣 ====
+reaction_types: ["舆论发酵"]  intensity: 4
+trigger: 2023年中国大陆青年就业压力高、学历贬值，网民以“学历是孔乙己脱不下的长衫”表达困境并引发共鸣
+actors: ["中国大陆青年/大学生网民", "官方媒体（央视、共青团媒体等）"]
+behavioral: 网民在社交平台以“学历不但是敲门砖，也是我下不来的高台，更是孔乙己脱不下的长衫”自嘲，类似抱怨“野火般地”扩散；“孔乙己文学”屡屡冲上热搜，并引起央视、共青团媒体的注意与批判。
+emotional: 焦虑、迷茫、不满、自嘲
+recorded_by: 混合
+outcome: 形成全国性网络舆论热议并引发官方媒体关注与批判；材料未显示具体政策结果或问题解决。
+mechanism: 利益受损与情绪传染：青年面临就业压力和学历贬值，个体困境通过网络低成本的谐仿表达迅速共鸣扩散。
+causal_chain: {"trigger": "青年就业压力高、学历贬值", "mechanism": "个体困境以“孔乙己”谐仿在网络上低成本传播并引发情绪共鸣", "reaction": "“孔乙己文学”冲上热搜并形成全国性舆论热议", "outcome": "引发官方媒体关注与批判，但材料未显示问题得到具体解决"}
+sources: [{"title": "小心话语陷阱，“孔乙己”标签不可随便认领 |媒体札记", "url": "https://m.cyol.com/gb/articles/2023-03/21/content_99pMvauaom.html", "type": "web"}, {"title": "“孔乙己的长衫”是内外因素相互作用产生的现象", "url": "https://gaojiao.cuc.edu.cn/edit/uploadfile/20234/2023-4-5-19-34-45.pdf", "type": "web"}, {"title": "摆脱“长衫”焦虑 不只是大学生的事--教育--人民网", "url": "http://edu.people.com.cn/n1/2023/0317/c1006-32646230.html", "type": "web"}, {"title": "孔乙己文学", "url": "https://zh.wikipedia.org/zh-cn/%E5%AD%94%E4%B9%99%E5%B7%B1%E6%96%87%E5%AD%B8", "type": "web"}, {"title": "年輕人工作難找 中國興起自嘲的「孔乙己文學」", "url": "https://news.ltn.com.tw/news/world/breakingnews/4242310", "type": "web"}, {"title": "林培瑞：“孔乙己文学”真能深刻说明中国当前问题？", "url": "https://voachinese.com/a/perry-link-on-lu-xun-s-reflection-of-chinese-society-20230628/7158740.html", "type": "web"}]
+credibility: 二手  confidence: 0.9
+
+==== hardest-job-season-for-8-74-million-grad-2020 | 2020年874万高校毕业生最难就业季 | 2020 | 2020 | 中国 | 疫情冲击下企业整体招聘规模缩减、部分企业招聘未恢复，同时2020年应届毕业生人数创历史新高，形成供需错配的就业冲击。 ====
+reaction_types: ["舆论发酵"]  intensity: 4
+trigger: 疫情冲击下企业整体招聘规模缩减、部分企业招聘未恢复，同时2020年应届毕业生人数创历史新高，形成供需错配的就业冲击。
+actors: ["2020年应届高校毕业生", "招聘企业", "高校及学院", "媒体和社交平台舆论"]
+behavioral: 材料显示，截至5月25日华南理工大学新闻与传播学院本科生就业率为35.17%、签约率仅14.48%、研究生就业率48.53%，学院向校友发出求助信；截至5月20日应届毕业生春招整体招聘规模较2019年同期下降27%；截至3月31日活跃求职的2020年应届生较2019年增加56%，企业对应届生招聘需求规模同比下降22%，小微企业降幅达60%；社交平台有人自嘲“毕业即失业”；7月1日至7月24日监测到高校毕业生就业相关舆情信息141307条，7月23日达到波峰29036条。
+emotional: 焦虑、自嘲、不信任、压力
+recorded_by: 媒体
+outcome: 未见明确解决结果；毕业生承受就业困难和求职焦虑，高校面临就业率压力并向外求助，就业率数据真实性受到舆论质疑。
+mechanism: 主要是利益受损与生存威胁：疫情下企业缩招使毕业生就业机会骤减，规模庞大的青年群体面临毕业即失业的风险，社交平台放大了焦虑和自嘲情绪，媒体监测和评论进一步推动舆论发酵。
+causal_chain: {"trigger": "疫情导致企业招聘规模缩减、部分招聘未恢复，874万应届毕业生集中求职。", "mechanism": "岗位供给下降与毕业生人数创新高叠加，毕业生就业利益和生存发展受到威胁，社交平台情绪传染并引发媒体关注。", "reaction": "毕业生在社交平台自嘲“毕业即失业”，高校就业率偏低并向校友求助，就业相关舆情大量发酵。", "outcome": "就业形势严峻，毕业生和高校承压，就业率数据公信力受到质疑，材料未给出明确政策解决结果。"}
+sources: [{"title": "874万毕业生迎来最难就业季：企业缩招、毁约、尴尬云招聘—人民网", "url": "http://finance.people.com.cn/n1/2020/0629/c1004-31762447.html", "type": "web"}, {"title": "就业季舆情观察：谨防就业率掺水舆情—中国甘肃网", "url": "http://yqpd.gscn.com.cn/system/2020/07/27/012429895.shtml", "type": "web"}, {"title": "874万应届毕业生疫情下的求职路—中国网", "url": "http://news.china.com.cn/2020-05/13/content_76037772.htm", "type": "web"}]
+credibility: 二手  confidence: 0.9

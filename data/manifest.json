@@ -1,0 +1,1730 @@
+[
+ {
+  "title_zh": "1825年英国银行恐慌与全国挤兑潮",
+  "title_en": "Panic of 1825",
+  "year": 1825,
+  "country": "英国",
+  "query": "1825 Panic of 1825 bank run crowds outside country banks gold withdrawal speculators petition",
+  "theme": "asset_bubble"
+ },
+ {
+  "title_zh": "1837年美国金融恐慌与纽约面粉暴动",
+  "title_en": "Panic of 1837",
+  "year": 1837,
+  "country": "美国",
+  "query": "1837 Panic of 1837 bank runs depositors queue New York flour riot unemployment protest meeting",
+  "theme": "asset_bubble"
+ },
+ {
+  "title_zh": "1873年维也纳证券交易所崩盘（创办人崩溃）",
+  "title_en": "Vienna Stock Exchange Crash of 1873 (Gründerkrach)",
+  "year": 1873,
+  "country": "奥地利",
+  "query": "1873 Vienna Stock Exchange crash Gründerkrach bank runs panic depositors queues protests",
+  "theme": "asset_bubble"
+ },
+ {
+  "title_zh": "1893年美国金融恐慌与失业大军向华盛顿请愿",
+  "title_en": "Panic of 1893 and Coxey's Army",
+  "year": 1893,
+  "country": "美国",
+  "query": "1893 Panic of 1893 bank runs depositors queues savings withdrawn Coxey's Army 1894 march protest",
+  "theme": "asset_bubble"
+ },
+ {
+  "title_zh": "1931年德国达纳特银行倒闭与储户挤兑",
+  "title_en": "1931 German Banking Crisis and Danatbank Collapse",
+  "year": 1931,
+  "country": "德国",
+  "query": "1931 Danatbank collapse German bank runs queues depositors panic withdraw savings",
+  "theme": "asset_bubble"
+ },
+ {
+  "title_zh": "1933年美国银行假日与全国挤兑潮",
+  "title_en": "1933 Bank Holiday and the Bank Runs",
+  "year": 1933,
+  "country": "美国",
+  "query": "1933 bank holiday bank runs queues depositors withdraw savings panic crowds",
+  "theme": "asset_bubble"
+ },
+ {
+  "title_zh": "1997年阿尔巴尼亚金字塔集资崩盘与武装骚乱",
+  "title_en": "1997 Albanian Pyramid Scheme Collapse",
+  "year": 1997,
+  "country": "阿尔巴尼亚",
+  "query": "1997 Albanian pyramid scheme collapse protests riots looters crowds angry investors",
+  "theme": "asset_bubble"
+ },
+ {
+  "title_zh": "1998年俄罗斯金融危机与银行挤兑",
+  "title_en": "1998 Russian Financial Crisis",
+  "year": 1998,
+  "country": "俄罗斯",
+  "query": "1998 Russian financial crisis bank runs queues ruble devaluation panic depositors hoarding",
+  "theme": "asset_bubble"
+ },
+ {
+  "title_zh": "2001年阿根廷“小栅栏”存款冻结与敲锅抗议",
+  "title_en": "2001 Argentine Corralito and Cacerolazo",
+  "year": 2001,
+  "country": "阿根廷",
+  "query": "2001 Argentina corralito cacerolazo protests bank deposit freeze queues withdrawals",
+  "theme": "asset_bubble"
+ },
+ {
+  "title_zh": "2007年英国北岩银行挤兑",
+  "title_en": "Northern Rock Bank Run",
+  "year": 2007,
+  "country": "英国",
+  "query": "2007 Northern Rock bank run queues depositors withdrawal panic branches",
+  "theme": "asset_bubble"
+ },
+ {
+  "title_zh": "2008年冰岛银行崩溃与“厨房革命”抗议",
+  "title_en": "2008 Icelandic Banking Collapse and Kitchenware Revolution",
+  "year": 2008,
+  "country": "冰岛",
+  "query": "2008 Iceland bank collapse Kitchenware Revolution protests parliament crowds capital controls",
+  "theme": "asset_bubble"
+ },
+ {
+  "title_zh": "2013年塞浦路斯存款减记与银行挤兑",
+  "title_en": "2013 Cypriot Deposit Haircut and Bank Run",
+  "year": 2013,
+  "country": "塞浦路斯",
+  "query": "2013 Cyprus bank deposit haircut bank run ATM queues protests capital controls",
+  "theme": "asset_bubble"
+ },
+ {
+  "title_zh": "2015年希腊银行关门与资本管制挤兑",
+  "title_en": "2015 Greek Bank Closure and Capital Controls",
+  "year": 2015,
+  "country": "希腊",
+  "query": "2015 Greek banks closed capital controls ATM queues pensioners crying protests",
+  "theme": "asset_bubble"
+ },
+ {
+  "title_zh": "1986年浙江乐清“抬会”崩盘与会主潜逃",
+  "title_en": "1986 Yueqing Rotating Savings Society Collapse",
+  "year": 1986,
+  "country": "中国",
+  "query": "1986 温州 乐清 抬会 崩盘 会主 潜逃 群众 聚集 打砸 抗议",
+  "theme": "asset_bubble"
+ },
+ {
+  "title_zh": "1993年沈太福长城机电非法集资案与投资者聚集请愿",
+  "title_en": "1993 Great Wall Mechanical & Electrical Illegal Fundraising Case",
+  "year": 1993,
+  "country": "中国",
+  "query": "1993 沈太福 长城机电 非法集资 集资群众 聚集 人民银行 请愿 挤兑",
+  "theme": "asset_bubble"
+ },
+ {
+  "title_zh": "2008年湖南吉首非法集资崩盘与“9·4”群体事件",
+  "title_en": "2008 Jishou Illegal Fundraising Collapse",
+  "year": 2008,
+  "country": "中国",
+  "query": "2008 吉首 非法集资 崩盘 集资群众 游行 堵路 围堵 9·4事件",
+  "theme": "asset_bubble"
+ },
+ {
+  "title_zh": "2015年“e租宝”非法集资爆雷与投资人维权",
+  "title_en": "2015 Ezubao Ponzi Collapse and Investor Protests",
+  "year": 2015,
+  "country": "中国",
+  "query": "2015 e租宝 爆雷 投资人 聚集 维权 抗议 请愿",
+  "theme": "asset_bubble"
+ },
+ {
+  "title_zh": "2022年河南村镇银行取款难与储户聚集维权",
+  "title_en": "2022 Henan Rural Banks Deposit Freeze Protests",
+  "year": 2022,
+  "country": "中国",
+  "query": "2022 河南 村镇银行 储户 取款难 聚集 维权 抗议 挤兑",
+  "theme": "asset_bubble"
+ },
+ {
+  "title_zh": "1837年美国经济恐慌与银行挤兑",
+  "title_en": "Panic of 1837",
+  "year": 1837,
+  "country": "美国",
+  "query": "1837 Panic of 1837 bank runs protests New York depositors",
+  "theme": "trust_collapse"
+ },
+ {
+  "title_zh": "1848年法国二月革命与巴黎街垒抗议",
+  "title_en": "French Revolution of 1848",
+  "year": 1848,
+  "country": "法国",
+  "query": "1848 French February Revolution protests barricades Paris workers",
+  "theme": "trust_collapse"
+ },
+ {
+  "title_zh": "1857年印度民族起义与涂油子弹谣言",
+  "title_en": "Indian Rebellion of 1857",
+  "year": 1857,
+  "country": "印度",
+  "query": "1857 Indian Rebellion sepoys revolt rumors Enfield cartridges protests",
+  "theme": "trust_collapse"
+ },
+ {
+  "title_zh": "1863年纽约征兵暴动",
+  "title_en": "New York City draft riots",
+  "year": 1863,
+  "country": "美国",
+  "query": "1863 New York draft riots protest conscription mob violence",
+  "theme": "trust_collapse"
+ },
+ {
+  "title_zh": "1877年美国铁路大罢工",
+  "title_en": "Great Railroad Strike of 1877",
+  "year": 1877,
+  "country": "美国",
+  "query": "1877 Great Railroad Strike riots protests workers train disruption",
+  "theme": "trust_collapse"
+ },
+ {
+  "title_zh": "1900年义和团运动与反洋教骚乱",
+  "title_en": "Boxer Rebellion",
+  "year": 1900,
+  "country": "中国",
+  "query": "1900 Boxer Rebellion anti-foreign riots boycott churches railways",
+  "theme": "trust_collapse"
+ },
+ {
+  "title_zh": "1905年中国抵制美货运动",
+  "title_en": "1905 Chinese boycott of American goods",
+  "year": 1905,
+  "country": "中国",
+  "query": "1905 Chinese boycott American goods protests merchants students",
+  "theme": "trust_collapse"
+ },
+ {
+  "title_zh": "1905年俄国流血星期日请愿",
+  "title_en": "Bloody Sunday 1905",
+  "year": 1905,
+  "country": "俄国",
+  "query": "1905 Bloody Sunday petition strike protest workers St Petersburg",
+  "theme": "trust_collapse"
+ },
+ {
+  "title_zh": "1911年四川保路运动与罢市罢工",
+  "title_en": "Sichuan Railway Protection Movement",
+  "year": 1911,
+  "country": "中国",
+  "query": "1911 Sichuan Railway Protection Movement protests strike shop closures",
+  "theme": "trust_collapse"
+ },
+ {
+  "title_zh": "1917年俄国二月革命与面包抢购",
+  "title_en": "February Revolution",
+  "year": 1917,
+  "country": "俄国",
+  "query": "1917 February Revolution bread riots strikes protests Petrograd",
+  "theme": "trust_collapse"
+ },
+ {
+  "title_zh": "1919年五四运动与抵制日货",
+  "title_en": "May Fourth Movement",
+  "year": 1919,
+  "country": "中国",
+  "query": "1919 May Fourth Movement boycott Japanese goods protests students strikes",
+  "theme": "trust_collapse"
+ },
+ {
+  "title_zh": "1925年五卅运动与抵制英日货",
+  "title_en": "May Thirtieth Movement",
+  "year": 1925,
+  "country": "中国",
+  "query": "1925 May Thirtieth Movement boycott British Japanese goods strike protests Shanghai",
+  "theme": "trust_collapse"
+ },
+ {
+  "title_zh": "1932年美国酬恤金进军",
+  "title_en": "Bonus Army",
+  "year": 1932,
+  "country": "美国",
+  "query": "1932 Bonus Army march protest veterans Washington DC eviction",
+  "theme": "trust_collapse"
+ },
+ {
+  "title_zh": "1943年孟加拉饥荒与囤积逃亡",
+  "title_en": "Bengal famine of 1943",
+  "year": 1943,
+  "country": "英属印度",
+  "query": "1943 Bengal famine hoarding panic migration riots food queues",
+  "theme": "trust_collapse"
+ },
+ {
+  "title_zh": "1955年蒙哥马利巴士抵制",
+  "title_en": "Montgomery bus boycott",
+  "year": 1955,
+  "country": "美国",
+  "query": "1955 Montgomery bus boycott protest segregation carpool",
+  "theme": "trust_collapse"
+ },
+ {
+  "title_zh": "1968年法国五月风暴总罢工",
+  "title_en": "May 1968 events in France",
+  "year": 1968,
+  "country": "法国",
+  "query": "1968 May events France general strike protests student worker riots",
+  "theme": "trust_collapse"
+ },
+ {
+  "title_zh": "1984年印度博帕尔毒气泄漏与恐慌逃亡",
+  "title_en": "Bhopal disaster",
+  "year": 1984,
+  "country": "印度",
+  "query": "1984 Bhopal gas leak panic evacuation protests riot",
+  "theme": "trust_collapse"
+ },
+ {
+  "title_zh": "1986年切尔诺贝利核事故与碘抢购逃亡",
+  "title_en": "Chernobyl disaster",
+  "year": 1986,
+  "country": "苏联/乌克兰",
+  "query": "1986 Chernobyl panic iodine hoarding evacuation protests",
+  "theme": "trust_collapse"
+ },
+ {
+  "title_zh": "1883年上海金融风潮（倒账风潮）",
+  "title_en": "Shanghai Financial Crisis of 1883",
+  "year": 1883,
+  "country": "中国",
+  "query": "1883年 上海 金融风潮 倒账 钱庄倒闭 商民 挤兑 恐慌",
+  "theme": "economic_refuge"
+ },
+ {
+  "title_zh": "1910年上海橡皮股票风潮",
+  "title_en": "Shanghai Rubber Stock Panic of 1910",
+  "year": 1910,
+  "country": "中国",
+  "query": "1910年 上海 橡皮股票风潮 钱庄倒闭 存户 挤兑 商民 破产",
+  "theme": "economic_refuge"
+ },
+ {
+  "title_zh": "1934年中国白银风潮",
+  "title_en": "China Silver Crisis 1934-1935",
+  "year": 1934,
+  "country": "中国",
+  "query": "1934年 白银风潮 白银外流 钱庄倒闭 挤兑 抢购白银 农村破产",
+  "theme": "economic_refuge"
+ },
+ {
+  "title_zh": "1947年上海黄金风潮",
+  "title_en": "Shanghai Gold Rush of 1947",
+  "year": 1947,
+  "country": "中国",
+  "query": "1947年 上海 黄金风潮 抢购黄金 挤兑 市民 排队 金价暴涨",
+  "theme": "economic_refuge"
+ },
+ {
+  "title_zh": "1948年金圆券改革失败与抢购风潮",
+  "title_en": "Gold Yuan Reform Collapse and Panic Buying of 1948",
+  "year": 1948,
+  "country": "中国",
+  "query": "1948年 金圆券 抢购风潮 上海 市民 囤积 物资 挤兑 黄金",
+  "theme": "economic_refuge"
+ },
+ {
+  "title_zh": "1962年大逃港（广东群众越境逃亡潮）",
+  "title_en": "The 1962 Great Escape to Hong Kong",
+  "year": 1962,
+  "country": "中国",
+  "query": "1962年 大逃港 逃亡潮 宝安 群众 越境 香港 边防",
+  "theme": "economic_refuge"
+ },
+ {
+  "title_zh": "1894年考克西失业者进军华盛顿",
+  "title_en": "Coxey's Army 1894",
+  "year": 1894,
+  "country": "美国",
+  "query": "1894 Coxey's Army 失业者 进军 华盛顿 请愿 逮捕 游行",
+  "theme": "economic_refuge"
+ },
+ {
+  "title_zh": "1932年美国退伍军人补偿金大军请愿",
+  "title_en": "Bonus Army 1932",
+  "year": 1932,
+  "country": "美国",
+  "query": "1932 Bonus Army 退伍军人 华盛顿 请愿 扎营 驱散 大萧条",
+  "theme": "economic_refuge"
+ },
+ {
+  "title_zh": "1936年英国贾罗失业者进军（饥饿游行）",
+  "title_en": "Jarrow March 1936",
+  "year": 1936,
+  "country": "英国",
+  "query": "1936 Jarrow March 贾罗 进军 失业者 徒步 请愿 饥饿游行",
+  "theme": "economic_refuge"
+ },
+ {
+  "title_zh": "1935年加拿大失业者渥太华进军",
+  "title_en": "On-to-Ottawa Trek 1935",
+  "year": 1935,
+  "country": "加拿大",
+  "query": "1935 On-to-Ottawa Trek 失业者 进军 渥太华 请愿 里贾纳 骚乱 镇压",
+  "theme": "economic_refuge"
+ },
+ {
+  "title_zh": "1931年德国银行业危机与储户挤兑",
+  "title_en": "German Banking Crisis of 1931",
+  "year": 1931,
+  "country": "德国",
+  "query": "1931 Germany banking crisis Danatbank 挤兑 储户 排队 提款 银行挤兑潮",
+  "theme": "economic_refuge"
+ },
+ {
+  "title_zh": "1989年委内瑞拉卡拉卡索骚乱",
+  "title_en": "Caracazo 1989",
+  "year": 1989,
+  "country": "委内瑞拉",
+  "query": "1989 Caracazo 加拉加斯 骚乱 哄抢 超市 抗议 油价上涨 镇压",
+  "theme": "economic_refuge"
+ },
+ {
+  "title_zh": "1998年印尼金融危机与五月骚乱",
+  "title_en": "Indonesian May 1998 Riots",
+  "year": 1998,
+  "country": "印度尼西亚",
+  "query": "1998 印尼 金融危机 五月骚乱 抢购 挤兑 华人 逃亡 哄抢",
+  "theme": "economic_refuge"
+ },
+ {
+  "title_zh": "1998年俄罗斯金融危机与挤兑抢购",
+  "title_en": "1998 Russian Financial Crisis",
+  "year": 1998,
+  "country": "俄罗斯",
+  "query": "1998 俄罗斯 金融危机 卢布贬值 银行挤兑 抢购 囤积 储户 排队",
+  "theme": "economic_refuge"
+ },
+ {
+  "title_zh": "2001年阿根廷金融危机与围锅抗议",
+  "title_en": "Argentinazo 2001",
+  "year": 2001,
+  "country": "阿根廷",
+  "query": "2001 阿根廷 金融危机 银行冻结存款 围锅抗议 cacerolazo 哄抢超市 挤兑",
+  "theme": "economic_refuge"
+ },
+ {
+  "title_zh": "2013年塞浦路斯银行存款减记与挤兑",
+  "title_en": "2013 Cypriot Financial Crisis",
+  "year": 2013,
+  "country": "塞浦路斯",
+  "query": "2013 塞浦路斯 银行 存款减记 挤兑 排队取款 抗议 资本管制",
+  "theme": "economic_refuge"
+ },
+ {
+  "title_zh": "2015年希腊银行挤兑与资本管制",
+  "title_en": "Greek Bank Run and Capital Controls 2015",
+  "year": 2015,
+  "country": "希腊",
+  "query": "2015 希腊 银行挤兑 资本管制 排队取款 ATM 公投 抗议",
+  "theme": "economic_refuge"
+ },
+ {
+  "title_zh": "1980年古巴马里尔偷渡潮",
+  "title_en": "Mariel Boatlift 1980",
+  "year": 1980,
+  "country": "古巴",
+  "query": "1980 古巴 Mariel 偷渡潮 逃亡 秘鲁大使馆 群众 经济困境 离境",
+  "theme": "economic_refuge"
+ },
+ {
+  "title_zh": "1877年美国铁路大罢工",
+  "title_en": "Great Railroad Strike of 1877",
+  "year": 1877,
+  "country": "美国",
+  "query": "1877年 美国铁路大罢工 工人罢工 骚乱 军警镇压 群众集会",
+  "theme": "labor_protest"
+ },
+ {
+  "title_zh": "1894年普尔曼大罢工",
+  "title_en": "Pullman Strike",
+  "year": 1894,
+  "country": "美国",
+  "query": "1894年 普尔曼大罢工 抵制火车 工人骚乱 联邦军队镇压",
+  "theme": "labor_protest"
+ },
+ {
+  "title_zh": "1911年纽约三角内衣工厂火灾及后续抗议",
+  "title_en": "Triangle Shirtwaist Factory fire",
+  "year": 1911,
+  "country": "美国",
+  "query": "1911年 纽约三角内衣工厂火灾 女工 悼念游行 抗议 罢工",
+  "theme": "labor_protest"
+ },
+ {
+  "title_zh": "1912年劳伦斯纺织工人罢工",
+  "title_en": "Lawrence textile strike",
+  "year": 1912,
+  "country": "美国",
+  "query": "1912年 劳伦斯纺织工人罢工 移民女工 面包与玫瑰 抗议游行 逮捕",
+  "theme": "labor_protest"
+ },
+ {
+  "title_zh": "1936—1937年弗林特静坐罢工",
+  "title_en": "Flint sit-down strike",
+  "year": 1936,
+  "country": "美国",
+  "query": "1936年 弗林特静坐罢工 汽车工人 占据工厂 冲突 罢工",
+  "theme": "labor_protest"
+ },
+ {
+  "title_zh": "1919年温尼伯总罢工",
+  "title_en": "Winnipeg General Strike",
+  "year": 1919,
+  "country": "加拿大",
+  "query": "1919年 温尼伯总罢工 总罢工 游行 镇压 流血星期六",
+  "theme": "labor_protest"
+ },
+ {
+  "title_zh": "1913年都柏林停工事件",
+  "title_en": "Dublin Lockout",
+  "year": 1913,
+  "country": "爱尔兰",
+  "query": "1913年 都柏林停工 工人 罢工 饥饿 集会 冲突",
+  "theme": "labor_protest"
+ },
+ {
+  "title_zh": "1889年伦敦码头工人大罢工",
+  "title_en": "London Dock strike of 1889",
+  "year": 1889,
+  "country": "英国",
+  "query": "1889年 伦敦码头工人大罢工 罢工 游行 募捐 集会",
+  "theme": "labor_protest"
+ },
+ {
+  "title_zh": "1984—1985年英国矿工大罢工",
+  "title_en": "UK miners' strike 1984–1985",
+  "year": 1984,
+  "country": "英国",
+  "query": "1984年 英国矿工大罢工 罢工 纠察 冲突 逮捕 社区募捐",
+  "theme": "labor_protest"
+ },
+ {
+  "title_zh": "1905年俄国流血星期日",
+  "title_en": "Bloody Sunday (1905)",
+  "year": 1905,
+  "country": "俄国",
+  "query": "1905年 俄国流血星期日 请愿 工人游行 枪击 罢工 骚乱",
+  "theme": "labor_protest"
+ },
+ {
+  "title_zh": "1980年格但斯克造船厂罢工与团结工会",
+  "title_en": "Gdańsk Shipyard strike / August 1980 strikes",
+  "year": 1980,
+  "country": "波兰",
+  "query": "1980年 格但斯克造船厂罢工 工人占领工厂 21条要求 团结工会",
+  "theme": "labor_protest"
+ },
+ {
+  "title_zh": "1956年波兹南事件",
+  "title_en": "Poznań June 1956",
+  "year": 1956,
+  "country": "波兰",
+  "query": "1956年 波兹南事件 工人抗议 游行 军警镇压 罢工",
+  "theme": "labor_protest"
+ },
+ {
+  "title_zh": "1953年东德6·17起义",
+  "title_en": "East German uprising of 1953",
+  "year": 1953,
+  "country": "东德",
+  "query": "1953年 东德六一七起义 工人罢工 游行 抗议 镇压 逃亡",
+  "theme": "labor_protest"
+ },
+ {
+  "title_zh": "1968年法国五月风暴工人总罢工",
+  "title_en": "May 1968 in France",
+  "year": 1968,
+  "country": "法国",
+  "query": "1968年 法国五月风暴 工人总罢工 工厂占领 游行 街头冲突",
+  "theme": "labor_protest"
+ },
+ {
+  "title_zh": "1959—1960年日本三池煤矿争议",
+  "title_en": "Miike Struggle",
+  "year": 1959,
+  "country": "日本",
+  "query": "1959年 日本三池煤矿争议 矿工罢工 工会 冲突 抵制解雇",
+  "theme": "labor_protest"
+ },
+ {
+  "title_zh": "1923年京汉铁路二七大罢工",
+  "title_en": "Beijing-Hankou Railway Strike (Erqi Strike)",
+  "year": 1923,
+  "country": "中国",
+  "query": "1923年 京汉铁路二七大罢工 工人罢工 集会 军警镇压 请愿",
+  "theme": "labor_protest"
+ },
+ {
+  "title_zh": "1925年五卅运动",
+  "title_en": "May Thirtieth Movement",
+  "year": 1925,
+  "country": "中国",
+  "query": "1925年 五卅运动 工人罢工 学生游行 抵制英日货 示威",
+  "theme": "labor_protest"
+ },
+ {
+  "title_zh": "2012年南非马里卡纳矿工罢工",
+  "title_en": "Marikana miners' strike",
+  "year": 2012,
+  "country": "南非",
+  "query": "2012年 南非马里卡纳矿工罢工 警民冲突 枪击 抗议 停工",
+  "theme": "labor_protest"
+ },
+ {
+  "title_zh": "爱尔兰大饥荒期间的佃农驱逐与抗租抵抗",
+  "title_en": "Irish Great Famine Evictions and Tenant Resistance",
+  "year": 1845,
+  "country": "爱尔兰",
+  "query": "1845 爱尔兰 大饥荒 佃农 驱逐 抗租 抵抗 抗议",
+  "theme": "housing_land"
+ },
+ {
+  "title_zh": "巴黎公社房租延期与租户抗争",
+  "title_en": "Paris Commune Rent Moratorium and Tenant Struggles",
+  "year": 1871,
+  "country": "法国",
+  "query": "1871 巴黎公社 房租 延期 租户 抗议",
+  "theme": "housing_land"
+ },
+ {
+  "title_zh": "爱尔兰土地战争与博伊科特抵制",
+  "title_en": "Irish Land War and the Boycott",
+  "year": 1880,
+  "country": "爱尔兰",
+  "query": "1880 爱尔兰 土地战争 抵制 抗租 驱逐 抗议",
+  "theme": "housing_land"
+ },
+ {
+  "title_zh": "1907年纽约市房租罢工",
+  "title_en": "1907 New York City Rent Strike",
+  "year": 1907,
+  "country": "美国",
+  "query": "1907 纽约 房租罢工 租户 抗议 驱逐",
+  "theme": "housing_land"
+ },
+ {
+  "title_zh": "1915年格拉斯哥房租罢工",
+  "title_en": "1915 Glasgow Rent Strike",
+  "year": 1915,
+  "country": "英国",
+  "query": "1915 格拉斯哥 房租罢工 妇女 抗议 驱逐",
+  "theme": "housing_land"
+ },
+ {
+  "title_zh": "1919年纽约市房租罢工",
+  "title_en": "1919 New York City Rent Strike",
+  "year": 1919,
+  "country": "美国",
+  "query": "1919 纽约 房租罢工 租户 抗议 驱逐",
+  "theme": "housing_land"
+ },
+ {
+  "title_zh": "1932年美国农民假日协会止赎抗议",
+  "title_en": "1932 Farmers' Holiday Association Foreclosure Protests",
+  "year": 1932,
+  "country": "美国",
+  "query": "1932 美国 农民假日协会 止赎 抗议 一分钱拍卖",
+  "theme": "housing_land"
+ },
+ {
+  "title_zh": "1933年巴塞罗那房租罢工",
+  "title_en": "1933 Barcelona Rent Strike",
+  "year": 1933,
+  "country": "西班牙",
+  "query": "1933 巴塞罗那 房租罢工 租户 抗议 驱逐",
+  "theme": "housing_land"
+ },
+ {
+  "title_zh": "1946年伦敦占屋运动",
+  "title_en": "1946 London Squatting Movement",
+  "year": 1946,
+  "country": "英国",
+  "query": "1946 伦敦 占屋运动 无家可归者 占领 空房 抗议",
+  "theme": "housing_land"
+ },
+ {
+  "title_zh": "1955年索菲亚敦强制搬迁与居民抵抗",
+  "title_en": "1955 Sophiatown Forced Removals and Resistance",
+  "year": 1955,
+  "country": "南非",
+  "query": "1955 索菲亚敦 强制搬迁 居民 抗议 抵抗",
+  "theme": "housing_land"
+ },
+ {
+  "title_zh": "1964年哈莱姆房租罢工",
+  "title_en": "1964 Harlem Rent Strike",
+  "year": 1964,
+  "country": "美国",
+  "query": "1964 哈莱姆 房租罢工 租户 抗议 驱逐",
+  "theme": "housing_land"
+ },
+ {
+  "title_zh": "1966年芝加哥开放住房游行",
+  "title_en": "1966 Chicago Open Housing Marches",
+  "year": 1966,
+  "country": "美国",
+  "query": "1966 芝加哥 开放住房 游行 抗议 种族隔离",
+  "theme": "housing_land"
+ },
+ {
+  "title_zh": "1968年华盛顿穷人运动复活城营地",
+  "title_en": "1968 Poor People's Campaign Resurrection City",
+  "year": 1968,
+  "country": "美国",
+  "query": "1968 华盛顿 穷人运动 复活城 营地 抗议 住房",
+  "theme": "housing_land"
+ },
+ {
+  "title_zh": "1980年阿姆斯特丹占屋者骚乱",
+  "title_en": "1980 Amsterdam Squatters' Riots",
+  "year": 1980,
+  "country": "荷兰",
+  "query": "1980 阿姆斯特丹 占屋者 骚乱 住房短缺 抗议",
+  "theme": "housing_land"
+ },
+ {
+  "title_zh": "2011年以色列住房抗议与帐篷城运动",
+  "title_en": "2011 Israel Housing Protests and Tent Cities",
+  "year": 2011,
+  "country": "以色列",
+  "query": "2011 以色列 住房抗议 帐篷城 房租 抗议",
+  "theme": "housing_land"
+ },
+ {
+  "title_zh": "2011年广东乌坎村土地维权抗议",
+  "title_en": "2011 Wukan Village Land Rights Protests",
+  "year": 2011,
+  "country": "中国",
+  "query": "2011 乌坎村 土地维权 抗议 示威",
+  "theme": "housing_land"
+ },
+ {
+  "title_zh": "2012年西班牙反驱逐运动与PAH抗议",
+  "title_en": "2012 Spanish Anti-Eviction Movement and PAH Protests",
+  "year": 2012,
+  "country": "西班牙",
+  "query": "2012 西班牙 反驱逐 运动 PAH 抗议 住房",
+  "theme": "housing_land"
+ },
+ {
+  "title_zh": "2013年伊斯坦布尔加济公园抗议",
+  "title_en": "2013 Istanbul Gezi Park Protests",
+  "year": 2013,
+  "country": "土耳其",
+  "query": "2013 伊斯坦布尔 加济公园 抗议 城市更新 拆迁",
+  "theme": "housing_land"
+ },
+ {
+  "title_zh": "1816年英国“无夏之年”粮价飞涨与面包骚乱",
+  "title_en": "British Bread Riots during the Year Without a Summer",
+  "year": 1816,
+  "country": "英国",
+  "query": "1816 英国 无夏之年 粮价飞涨 面包骚乱 抢粮 群众反应",
+  "theme": "inflation_hoarding"
+ },
+ {
+  "title_zh": "1847年柏林“土豆革命”食品价格骚乱",
+  "title_en": "Berlin Potato Revolution",
+  "year": 1847,
+  "country": "普鲁士（德国）",
+  "query": "1847 柏林 土豆革命 食品价格 骚乱 抢购 囤积",
+  "theme": "inflation_hoarding"
+ },
+ {
+  "title_zh": "1857年美国金融恐慌与银行挤兑",
+  "title_en": "Panic of 1857",
+  "year": 1857,
+  "country": "美国",
+  "query": "1857 美国 金融恐慌 银行挤兑 储户排队 失业抗议",
+  "theme": "inflation_hoarding"
+ },
+ {
+  "title_zh": "1914年一战爆发时英国银行挤兑与食品抢购",
+  "title_en": "British Bank Run and Food Panic at the Outbreak of World War I",
+  "year": 1914,
+  "country": "英国",
+  "query": "1914 英国 一战爆发 银行挤兑 食品抢购 囤积",
+  "theme": "inflation_hoarding"
+ },
+ {
+  "title_zh": "1917年俄国彼得格勒面包骚乱",
+  "title_en": "Petrograd Bread Riots",
+  "year": 1917,
+  "country": "俄罗斯帝国",
+  "query": "1917 彼得格勒 面包骚乱 排队 罢工 抗议",
+  "theme": "inflation_hoarding"
+ },
+ {
+  "title_zh": "1933年美国银行业危机与挤兑潮",
+  "title_en": "U.S. Banking Crisis and Bank Holiday",
+  "year": 1933,
+  "country": "美国",
+  "query": "1933 美国 银行业危机 银行挤兑 储户排队 挤兑潮",
+  "theme": "inflation_hoarding"
+ },
+ {
+  "title_zh": "1948年中国金圆券改革与上海抢购风潮",
+  "title_en": "Chinese Gold Yuan Reform and Shanghai Panic Buying",
+  "year": 1948,
+  "country": "中国",
+  "query": "1948 中国 金圆券改革 上海 抢购风潮 囤积 物价飞涨",
+  "theme": "inflation_hoarding"
+ },
+ {
+  "title_zh": "1973年石油危机美国加油站排队与恐慌性加油",
+  "title_en": "1973 Oil Crisis Gasoline Panic Buying in the United States",
+  "year": 1973,
+  "country": "美国",
+  "query": "1973 美国 石油危机 加油站排队 恐慌性加油 囤积",
+  "theme": "inflation_hoarding"
+ },
+ {
+  "title_zh": "1989年阿根廷恶性通胀与超市哄抢",
+  "title_en": "Argentine Hyperinflation and Supermarket Looting",
+  "year": 1989,
+  "country": "阿根廷",
+  "query": "1989 阿根廷 恶性通胀 超市哄抢 食品抢购 抗议",
+  "theme": "inflation_hoarding"
+ },
+ {
+  "title_zh": "1990年苏联食品短缺与恐慌性囤积",
+  "title_en": "Soviet Food Shortages and Panic Buying",
+  "year": 1990,
+  "country": "苏联",
+  "query": "1990 苏联 食品短缺 恐慌性囤积 排队 抢购",
+  "theme": "inflation_hoarding"
+ },
+ {
+  "title_zh": "1998年俄罗斯金融危机中的银行挤兑与抢购",
+  "title_en": "Russian Financial Crisis Bank Runs and Panic Buying",
+  "year": 1998,
+  "country": "俄罗斯",
+  "query": "1998 俄罗斯 金融危机 银行挤兑 抢购 囤积 卢布贬值",
+  "theme": "inflation_hoarding"
+ },
+ {
+  "title_zh": "2001年阿根廷“小栅栏”银行冻结与抗议挤兑",
+  "title_en": "Argentine Corralito Bank Freeze and Protests",
+  "year": 2001,
+  "country": "阿根廷",
+  "query": "2001 阿根廷 小栅栏 银行冻结 挤兑 抗议 抢购",
+  "theme": "inflation_hoarding"
+ },
+ {
+  "title_zh": "2003年中国SARS疫情中的抢购潮",
+  "title_en": "SARS Panic Buying in China",
+  "year": 2003,
+  "country": "中国",
+  "query": "2003 中国 SARS 抢购潮 米醋 食盐 口罩 囤积",
+  "theme": "inflation_hoarding"
+ },
+ {
+  "title_zh": "2007年英国北岩银行挤兑事件",
+  "title_en": "Northern Rock Bank Run",
+  "year": 2007,
+  "country": "英国",
+  "query": "2007 英国 北岩银行 挤兑 储户排队 恐慌",
+  "theme": "inflation_hoarding"
+ },
+ {
+  "title_zh": "2008年津巴布韦恶性通胀与抢购囤积",
+  "title_en": "Zimbabwe Hyperinflation and Panic Buying",
+  "year": 2008,
+  "country": "津巴布韦",
+  "query": "2008 津巴布韦 恶性通胀 抢购 囤积 银行排队",
+  "theme": "inflation_hoarding"
+ },
+ {
+  "title_zh": "2016年委内瑞拉食品短缺与哄抢",
+  "title_en": "Venezuelan Food Shortages and Looting",
+  "year": 2016,
+  "country": "委内瑞拉",
+  "query": "2016 委内瑞拉 食品短缺 哄抢 抢购 囤积 抗议",
+  "theme": "inflation_hoarding"
+ },
+ {
+  "title_zh": "2020年美国新冠疫情初期卫生纸抢购潮",
+  "title_en": "COVID-19 Toilet Paper Panic Buying in the United States",
+  "year": 2020,
+  "country": "美国",
+  "query": "2020 美国 新冠疫情 卫生纸抢购 超市排队 囤积",
+  "theme": "inflation_hoarding"
+ },
+ {
+  "title_zh": "2022年斯里兰卡燃油排队与经济危机抗议",
+  "title_en": "Sri Lankan Fuel Queues and Economic Crisis Protests",
+  "year": 2022,
+  "country": "斯里兰卡",
+  "query": "2022 斯里兰卡 燃油排队 经济危机 抢购 抗议 囤积",
+  "theme": "inflation_hoarding"
+ },
+ {
+  "title_zh": "费城本土主义暴乱（反爱尔兰天主教移民）",
+  "title_en": "Philadelphia Nativist Riots",
+  "year": 1844,
+  "country": "美国",
+  "query": "1844 Philadelphia Nativist Riots 反天主教 爱尔兰移民 教堂被焚 骚乱 群众",
+  "theme": "immigration_identity"
+ },
+ {
+  "title_zh": "澳大利亚兰明低地排华暴乱",
+  "title_en": "Lambing Flat Riots",
+  "year": 1861,
+  "country": "澳大利亚",
+  "query": "1861 Lambing Flat riots 兰明低地 华人矿工 营地 袭击 驱逐 暴乱",
+  "theme": "immigration_identity"
+ },
+ {
+  "title_zh": "洛杉矶华人屠杀（1871年）",
+  "title_en": "Chinese Massacre of 1871",
+  "year": 1871,
+  "country": "美国",
+  "query": "1871 Los Angeles Chinese Massacre 洛杉矶 唐人街 私刑 暴徒 五百人 骚乱",
+  "theme": "immigration_identity"
+ },
+ {
+  "title_zh": "中国抵制美货运动（抗议美国排华法案）",
+  "title_en": "1905 Chinese Boycott of American Goods",
+  "year": 1905,
+  "country": "中国",
+  "query": "1905 抵制美货运动 上海 商会 集会 拒买美货 排华法案 群众",
+  "theme": "immigration_identity"
+ },
+ {
+  "title_zh": "温哥华反亚裔骚乱",
+  "title_en": "Vancouver Anti-Asian Riots",
+  "year": 1907,
+  "country": "加拿大",
+  "query": "1907 Vancouver anti-Asian riot 温哥华 唐人街 打砸 排亚裔 集会 游行",
+  "theme": "immigration_identity"
+ },
+ {
+  "title_zh": "关东大地震后朝鲜人遭屠杀与排外谣言",
+  "title_en": "Kanto Massacre of Koreans after the Great Kanto Earthquake",
+  "year": 1923,
+  "country": "日本",
+  "query": "1923 关东大地震 朝鲜人 屠杀 谣言 自卫团 排外 暴行",
+  "theme": "immigration_identity"
+ },
+ {
+  "title_zh": "朝鲜排华暴动（万宝山事件后）",
+  "title_en": "1931 Korean Anti-Chinese Riots",
+  "year": 1931,
+  "country": "朝鲜",
+  "query": "1931 朝鲜 排华 暴动 万宝山 华侨 商铺 袭击 逃亡",
+  "theme": "immigration_identity"
+ },
+ {
+  "title_zh": "美国墨西哥裔大规模遣返运动",
+  "title_en": "Mexican Repatriation",
+  "year": 1931,
+  "country": "美国",
+  "query": "1931 Mexican Repatriation 洛杉矶 墨西哥裔 遣返 突袭 排队 自愿遣返 逃亡",
+  "theme": "immigration_identity"
+ },
+ {
+  "title_zh": "日裔美国人强制搬迁与集中营关押",
+  "title_en": "Japanese American Internment Evacuation",
+  "year": 1942,
+  "country": "美国",
+  "query": "1942 日裔美国人 强制搬迁 集中营 财产抛售 集合报到 排队 群众",
+  "theme": "immigration_identity"
+ },
+ {
+  "title_zh": "印巴分治与千万人大逃亡",
+  "title_en": "Partition of India and the Great Migration",
+  "year": 1947,
+  "country": "印度",
+  "query": "1947 印巴分治 难民 火车 大逃亡 迁移 骚乱 难民营",
+  "theme": "immigration_identity"
+ },
+ {
+  "title_zh": "柏林墙修筑与东德逃亡潮",
+  "title_en": "Construction of the Berlin Wall and the Flight from East Germany",
+  "year": 1961,
+  "country": "德国",
+  "query": "1961 柏林墙 修筑 东柏林 逃亡 跳窗 地下通道 家庭分离 群众",
+  "theme": "immigration_identity"
+ },
+ {
+  "title_zh": "中国大陆难民大逃港",
+  "title_en": "The Great Escape to Hong Kong",
+  "year": 1962,
+  "country": "中国",
+  "query": "1962 大逃港 广东 难民 涌入香港 边境 遣返 收容 群众",
+  "theme": "immigration_identity"
+ },
+ {
+  "title_zh": "乌干达驱逐亚裔居民",
+  "title_en": "Expulsion of Asians from Uganda",
+  "year": 1972,
+  "country": "乌干达",
+  "query": "1972 乌干达 亚裔 驱逐 阿明 财产抛售 离境 排队 逃亡",
+  "theme": "immigration_identity"
+ },
+ {
+  "title_zh": "古巴马列尔偷渡潮与秘鲁使馆事件",
+  "title_en": "Mariel Boatlift and the Peruvian Embassy Incident",
+  "year": 1980,
+  "country": "古巴",
+  "query": "1980 马列尔 偷渡 古巴 秘鲁大使馆 万人涌入 逃亡 排队 出境",
+  "theme": "immigration_identity"
+ },
+ {
+  "title_zh": "德国罗斯托克—利希滕哈根排外骚乱",
+  "title_en": "Rostock-Lichtenhagen Riots",
+  "year": 1992,
+  "country": "德国",
+  "query": "1992 Rostock-Lichtenhagen 罗斯托克 排外骚乱 难民中心 围攻 围观鼓掌",
+  "theme": "immigration_identity"
+ },
+ {
+  "title_zh": "加州187号提案抗议与学生罢课",
+  "title_en": "Protests against California Proposition 187",
+  "year": 1994,
+  "country": "美国",
+  "query": "1994 加州 187号提案 抗议 游行 学生罢课 抵制 无证移民",
+  "theme": "immigration_identity"
+ },
+ {
+  "title_zh": "印尼五月排华暴动与华人逃亡",
+  "title_en": "May 1998 Riots in Indonesia",
+  "year": 1998,
+  "country": "印度尼西亚",
+  "query": "1998 印尼 五月暴动 排华 华人 逃亡 挤兑 抢购 撤离",
+  "theme": "immigration_identity"
+ },
+ {
+  "title_zh": "匈牙利凯莱蒂火车站难民滞留对峙",
+  "title_en": "Keleti Station Standoff during the European Migrant Crisis",
+  "year": 2015,
+  "country": "匈牙利",
+  "query": "2015 布达佩斯 凯莱蒂火车站 难民 滞留 抗议 铁丝网 徒步逃亡",
+  "theme": "immigration_identity"
+ },
+ {
+  "title_zh": "1832年巴黎霍乱骚乱（投毒谣言）",
+  "title_en": "1832 Paris cholera riots",
+  "year": 1832,
+  "country": "法国",
+  "query": "1832 巴黎 霍乱 投毒谣言 骚乱 民众 抗议 攻击医生",
+  "theme": "info_manipulation"
+ },
+ {
+  "title_zh": "1857年印度民族起义与涂油子弹谣言",
+  "title_en": "Indian Rebellion of 1857",
+  "year": 1857,
+  "country": "印度（英属印度）",
+  "query": "1857 印度民族起义 涂油子弹谣言 士兵 哗变 民众 暴动",
+  "theme": "info_manipulation"
+ },
+ {
+  "title_zh": "1898年缅因号爆炸与黄色新闻战争狂热",
+  "title_en": "USS Maine explosion and yellow journalism",
+  "year": 1898,
+  "country": "美国",
+  "query": "1898 缅因号爆炸 黄色新闻 战争狂热 集会 参军 志愿兵",
+  "theme": "info_manipulation"
+ },
+ {
+  "title_zh": "1900年义和团运动与反洋教谣言",
+  "title_en": "Boxer Rebellion",
+  "year": 1900,
+  "country": "中国",
+  "query": "1900 义和团 反洋教谣言 围攻使馆 民众 暴动 抵制",
+  "theme": "info_manipulation"
+ },
+ {
+  "title_zh": "1903年基希讷乌大屠杀（血祭诽谤谣言）",
+  "title_en": "Kishinev pogrom",
+  "year": 1903,
+  "country": "俄罗斯帝国（今摩尔多瓦）",
+  "query": "1903 基希讷乌 大屠杀 血祭诽谤 骚乱 暴民 攻击犹太人",
+  "theme": "info_manipulation"
+ },
+ {
+  "title_zh": "1910年长沙抢米风潮",
+  "title_en": "Changsha Rice Riot",
+  "year": 1910,
+  "country": "中国",
+  "query": "1910 长沙 抢米风潮 谣言 抢购 骚乱 民众 围攻",
+  "theme": "info_manipulation"
+ },
+ {
+  "title_zh": "1921年塔尔萨种族骚乱（袭击谣言）",
+  "title_en": "Tulsa Race Massacre",
+  "year": 1921,
+  "country": "美国",
+  "query": "1921 塔尔萨 种族骚乱 谣言 暴民 纵火 逃亡",
+  "theme": "info_manipulation"
+ },
+ {
+  "title_zh": "1923年关东大地震与朝鲜人暴动谣言",
+  "title_en": "Kantō Massacre",
+  "year": 1923,
+  "country": "日本",
+  "query": "1923 关东大地震 朝鲜人暴动谣言 屠杀 自警团 恐慌",
+  "theme": "info_manipulation"
+ },
+ {
+  "title_zh": "1947年印巴分治谣言与族群暴力",
+  "title_en": "Partition of India violence",
+  "year": 1947,
+  "country": "英属印度",
+  "query": "1947 印巴分治 谣言 族群暴力 大逃亡 骚乱 难民",
+  "theme": "info_manipulation"
+ },
+ {
+  "title_zh": "1982年泰诺投毒恐慌",
+  "title_en": "1982 Tylenol poisonings",
+  "year": 1982,
+  "country": "美国",
+  "query": "1982 泰诺 投毒 恐慌 抢购 下架 仿效威胁",
+  "theme": "info_manipulation"
+ },
+ {
+  "title_zh": "1986年切尔诺贝利核事故与辐射谣言",
+  "title_en": "Chernobyl disaster",
+  "year": 1986,
+  "country": "苏联（今乌克兰）",
+  "query": "1986 切尔诺贝利 辐射谣言 碘片 抢购 恐慌 撤离",
+  "theme": "info_manipulation"
+ },
+ {
+  "title_zh": "1994年卢旺达大屠杀与仇恨电台",
+  "title_en": "Rwandan genocide and RTLM",
+  "year": 1994,
+  "country": "卢旺达",
+  "query": "1994 卢旺达 大屠杀 仇恨电台 煽动 路障 民兵 杀戮",
+  "theme": "info_manipulation"
+ },
+ {
+  "title_zh": "1998年MMR疫苗与自闭症谣言",
+  "title_en": "MMR vaccine and autism controversy",
+  "year": 1998,
+  "country": "英国",
+  "query": "1998 MMR疫苗 自闭症谣言 疫苗拒绝 家长 恐慌 接种率下降",
+  "theme": "info_manipulation"
+ },
+ {
+  "title_zh": "2003年SARS谣言与抢购潮",
+  "title_en": "2003 SARS rumors and panic buying",
+  "year": 2003,
+  "country": "中国",
+  "query": "2003 SARS 谣言 抢购 板蓝根 醋 口罩 恐慌",
+  "theme": "info_manipulation"
+ },
+ {
+  "title_zh": "2010年海地霍乱谣言与骚乱",
+  "title_en": "2010 Haiti cholera riots",
+  "year": 2010,
+  "country": "海地",
+  "query": "2010 海地 霍乱 谣言 骚乱 攻击联合国 营地 抗议",
+  "theme": "info_manipulation"
+ },
+ {
+  "title_zh": "2014年西非埃博拉谣言与袭击医疗人员",
+  "title_en": "2014 Ebola rumors and attacks on health workers",
+  "year": 2014,
+  "country": "几内亚/利比里亚/塞拉利昂",
+  "query": "2014 西非 埃博拉 谣言 攻击 医疗队 诊所 恐慌 逃跑",
+  "theme": "info_manipulation"
+ },
+ {
+  "title_zh": "2018年印度WhatsApp儿童绑架谣言与私刑",
+  "title_en": "2018 India WhatsApp lynchings",
+  "year": 2018,
+  "country": "印度",
+  "query": "2018 印度 WhatsApp 儿童绑架谣言 私刑 暴民 恐慌 逃散",
+  "theme": "info_manipulation"
+ },
+ {
+  "title_zh": "2020年5G新冠病毒阴谋论与基站纵火",
+  "title_en": "2020 5G COVID-19 conspiracy arson",
+  "year": 2020,
+  "country": "英国",
+  "query": "2020 英国 5G 新冠病毒 阴谋论 纵火 基站 抗议",
+  "theme": "info_manipulation"
+ },
+ {
+  "title_zh": "1832年巴黎霍乱暴动",
+  "title_en": "1832 Paris Cholera Riots",
+  "year": 1832,
+  "country": "法国",
+  "query": "1832 巴黎 霍乱 暴动 民众 怀疑 医生 下毒 骚乱 Paris cholera riots 1832 mob poison",
+  "theme": "public_health"
+ },
+ {
+  "title_zh": "1885年蒙特利尔天花疫情与反疫苗暴动",
+  "title_en": "1885 Montreal Smallpox Riots",
+  "year": 1885,
+  "country": "加拿大",
+  "query": "1885 蒙特利尔 天花 反疫苗 暴动 打砸 接种站 Montreal smallpox riot 1885 anti-vaccination mob",
+  "theme": "public_health"
+ },
+ {
+  "title_zh": "1892年汉堡霍乱疫情与民众骚乱",
+  "title_en": "1892 Hamburg Cholera Epidemic and Riots",
+  "year": 1892,
+  "country": "德国",
+  "query": "1892 汉堡 霍乱 暴动 袭击 防疫人员 恐慌 Hamburg cholera riot 1892 protest",
+  "theme": "public_health"
+ },
+ {
+  "title_zh": "1894年香港鼠疫与居民逃亡、抵制防疫",
+  "title_en": "1894 Hong Kong Plague: Flight and Resistance",
+  "year": 1894,
+  "country": "中国香港",
+  "query": "1894 香港 鼠疫 居民 逃亡 抵制 消毒 隔离 抗议 Hong Kong plague 1894 residents flee resistance",
+  "theme": "public_health"
+ },
+ {
+  "title_zh": "1896年孟买鼠疫与浦那防疫骚乱",
+  "title_en": "1896 Bombay Plague and Pune Riots",
+  "year": 1896,
+  "country": "英属印度",
+  "query": "1896 孟买 鼠疫 骚乱 浦那 抗议 隔离 搜查 Bombay plague riots 1896 Pune protest",
+  "theme": "public_health"
+ },
+ {
+  "title_zh": "1900年檀香山唐人街鼠疫焚城与居民抵抗",
+  "title_en": "1900 Honolulu Chinatown Plague Fire",
+  "year": 1900,
+  "country": "美国（夏威夷）",
+  "query": "1900 檀香山 唐人街 鼠疫 焚烧 居民 抵抗 逃亡 Honolulu Chinatown plague fire 1900 resistance",
+  "theme": "public_health"
+ },
+ {
+  "title_zh": "1900年旧金山唐人街鼠疫隔离与华人商户抗议",
+  "title_en": "1900 San Francisco Chinatown Plague Quarantine Protest",
+  "year": 1900,
+  "country": "美国",
+  "query": "1900 旧金山 唐人街 鼠疫 隔离 华人 商户 抗议 抵制 San Francisco Chinatown plague quarantine protest 1900",
+  "theme": "public_health"
+ },
+ {
+  "title_zh": "1910—1911年东北鼠疫与民众恐慌逃亡",
+  "title_en": "1910-1911 Manchurian Plague Panic",
+  "year": 1910,
+  "country": "中国",
+  "query": "1910 东北 鼠疫 恐慌 逃亡 抢购 哈尔滨 傅家甸 居民 逃离 Manchurian plague 1910 panic flight",
+  "theme": "public_health"
+ },
+ {
+  "title_zh": "1924年洛杉矶鼠疫与墨西哥裔社区抵制隔离",
+  "title_en": "1924 Los Angeles Plague Quarantine Resistance",
+  "year": 1924,
+  "country": "美国",
+  "query": "1924 洛杉矶 鼠疫 隔离 墨西哥裔 社区 抵抗 抗议 Los Angeles plague 1924 quarantine resistance",
+  "theme": "public_health"
+ },
+ {
+  "title_zh": "1988年上海甲肝大流行与板蓝根抢购潮",
+  "title_en": "1988 Shanghai Hepatitis A Outbreak and Panic Buying",
+  "year": 1988,
+  "country": "中国",
+  "query": "1988 上海 甲肝 暴发 抢购 板蓝根 医院 挤爆 恐慌 Shanghai hepatitis A 1988 panic buying",
+  "theme": "public_health"
+ },
+ {
+  "title_zh": "1994年印度苏拉特鼠疫与大逃亡",
+  "title_en": "1994 Surat Plague Exodus",
+  "year": 1994,
+  "country": "印度",
+  "query": "1994 苏拉特 鼠疫 大逃亡 数十万人 逃离 骚乱 袭击医院 Surat plague 1994 exodus panic",
+  "theme": "public_health"
+ },
+ {
+  "title_zh": "1996年英国疯牛病危机与牛肉抵制",
+  "title_en": "1996 UK BSE Crisis and Beef Boycott",
+  "year": 1996,
+  "country": "英国",
+  "query": "1996 英国 疯牛病 牛肉 抵制 恐慌 学校 禁供 消费者 BSE crisis 1996 beef boycott panic",
+  "theme": "public_health"
+ },
+ {
+  "title_zh": "2003年SARS疫情期间的抢购与逃离潮",
+  "title_en": "2003 SARS Panic Buying and Flight in China",
+  "year": 2003,
+  "country": "中国",
+  "query": "2003 非典 SARS 抢购 白醋 板蓝根 食盐 逃离 北京 大学生 离校 panic buying",
+  "theme": "public_health"
+ },
+ {
+  "title_zh": "2009年墨西哥猪流感封城与口罩抢购",
+  "title_en": "2009 Mexico H1N1 Lockdown and Mask Panic",
+  "year": 2009,
+  "country": "墨西哥",
+  "query": "2009 墨西哥 猪流感 H1N1 封城 抢购 口罩 恐慌 歧视 Mexico swine flu 2009 lockdown panic buying masks",
+  "theme": "public_health"
+ },
+ {
+  "title_zh": "2010年海地霍乱疫情与反联合国抗议骚乱",
+  "title_en": "2010 Haiti Cholera Protests and Riots",
+  "year": 2010,
+  "country": "海地",
+  "query": "2010 海地 霍乱 抗议 骚乱 联合国 维和部队 示威 Haiti cholera riots 2010 protest MINUSTAH",
+  "theme": "public_health"
+ },
+ {
+  "title_zh": "2011年德国肠出血性大肠杆菌疫情与西班牙黄瓜抵制",
+  "title_en": "2011 German E. coli Outbreak and Cucumber Boycott",
+  "year": 2011,
+  "country": "德国/西班牙",
+  "query": "2011 德国 大肠杆菌 O104 西班牙 黄瓜 抵制 农民 抗议 恐慌 E. coli 2011 cucumber boycott protests",
+  "theme": "public_health"
+ },
+ {
+  "title_zh": "2014年西非埃博拉疫情与蒙罗维亚西点区隔离骚乱",
+  "title_en": "2014 Ebola West Point Quarantine Riot",
+  "year": 2014,
+  "country": "利比里亚",
+  "query": "2014 利比里亚 埃博拉 西点区 隔离 骚乱 抗议 袭击 医疗队 West Point Ebola riot 2014 quarantine protest",
+  "theme": "public_health"
+ },
+ {
+  "title_zh": "2020年全球新冠疫情初期卫生纸抢购潮",
+  "title_en": "2020 Global Toilet Paper Panic Buying",
+  "year": 2020,
+  "country": "全球（美、澳、英、日等）",
+  "query": "2020 新冠 疫情 卫生纸 抢购 超市 货架 空 恐慌 囤积 COVID-19 toilet paper panic buying 2020",
+  "theme": "public_health"
+ },
+ {
+  "title_zh": "五四运动",
+  "title_en": "May Fourth Movement",
+  "year": 1919,
+  "country": "中国",
+  "query": "1919年五四运动 北京学生游行示威 抵制日货 罢课罢市 群众反应",
+  "theme": "youth_crisis"
+ },
+ {
+  "title_zh": "一二·九学生运动",
+  "title_en": "December 9th Movement",
+  "year": 1935,
+  "country": "中国",
+  "query": "1935年一二九运动 北平学生请愿游行 罢课 抗日救亡 群众反应",
+  "theme": "youth_crisis"
+ },
+ {
+  "title_zh": "反饥饿、反内战、反迫害运动",
+  "title_en": "Anti-Hunger, Anti-Civil War, Anti-Persecution Movement",
+  "year": 1947,
+  "country": "中国",
+  "query": "1947年反饥饿反内战反迫害运动 学生罢课请愿 南京游行 五二〇惨案",
+  "theme": "youth_crisis"
+ },
+ {
+  "title_zh": "匈牙利革命（裴多菲俱乐部学生游行）",
+  "title_en": "Hungarian Revolution of 1956",
+  "year": 1956,
+  "country": "匈牙利",
+  "query": "1956年匈牙利革命 布达佩斯学生游行 裴多菲俱乐部 起义 群众反应",
+  "theme": "youth_crisis"
+ },
+ {
+  "title_zh": "日本反安保斗争",
+  "title_en": "1960 Anpo Protests",
+  "year": 1960,
+  "country": "日本",
+  "query": "1960年日本反安保斗争 学生示威 国会包围 桦美智子 群众抗议",
+  "theme": "youth_crisis"
+ },
+ {
+  "title_zh": "伯克利自由言论运动",
+  "title_en": "Free Speech Movement",
+  "year": 1964,
+  "country": "美国",
+  "query": "1964年伯克利自由言论运动 学生静坐 占领校园 警民冲突",
+  "theme": "youth_crisis"
+ },
+ {
+  "title_zh": "法国五月风暴",
+  "title_en": "May 1968 in France",
+  "year": 1968,
+  "country": "法国",
+  "query": "1968年法国五月风暴 学生占领索邦 街垒 全国总罢工 百万人游行",
+  "theme": "youth_crisis"
+ },
+ {
+  "title_zh": "墨西哥特拉特洛尔科事件",
+  "title_en": "Tlatelolco Massacre",
+  "year": 1968,
+  "country": "墨西哥",
+  "query": "1968年墨西哥特拉特洛尔科事件 学生集会 军队镇压 三文化广场",
+  "theme": "youth_crisis"
+ },
+ {
+  "title_zh": "东大安田讲堂事件（全共斗）",
+  "title_en": "University of Tokyo Yasuda Auditorium Incident",
+  "year": 1968,
+  "country": "日本",
+  "query": "1968年日本东大安田讲堂事件 全共斗学生占领 防暴警察攻防 抗议",
+  "theme": "youth_crisis"
+ },
+ {
+  "title_zh": "西德学生运动与施普林格抗议",
+  "title_en": "West German Student Movement and Springer Protests",
+  "year": 1968,
+  "country": "西德",
+  "query": "1968年西德学生运动 施普林格抗议 鲁迪·杜契克 街头骚乱 学生游行",
+  "theme": "youth_crisis"
+ },
+ {
+  "title_zh": "韩国六月民主抗争",
+  "title_en": "June Democratic Struggle",
+  "year": 1987,
+  "country": "韩国",
+  "query": "1987年韩国六月民主抗争 学生示威 百万人集会 催泪弹 朴钟哲",
+  "theme": "youth_crisis"
+ },
+ {
+  "title_zh": "缅甸8888民主运动",
+  "title_en": "8888 Uprising",
+  "year": 1988,
+  "country": "缅甸",
+  "query": "1988年缅甸8888民主运动 学生游行 仰光大示威 军队镇压",
+  "theme": "youth_crisis"
+ },
+ {
+  "title_zh": "法国郊区青年骚乱",
+  "title_en": "2005 French Suburban Riots",
+  "year": 2005,
+  "country": "法国",
+  "query": "2005年法国郊区骚乱 青年焚烧汽车 移民二代 紧急状态 群众反应",
+  "theme": "youth_crisis"
+ },
+ {
+  "title_zh": "希腊雅典青年骚乱",
+  "title_en": "2008 Greek Riots",
+  "year": 2008,
+  "country": "希腊",
+  "query": "2008年希腊骚乱 青年抗议 警察枪杀少年 雅典纵火 全国罢工",
+  "theme": "youth_crisis"
+ },
+ {
+  "title_zh": "英国学生抗议学费上涨",
+  "title_en": "2010 UK Student Protests against Tuition Fees",
+  "year": 2010,
+  "country": "英国",
+  "query": "2010年英国学生抗议学费上涨 学生游行 占领保守党总部 骚乱",
+  "theme": "youth_crisis"
+ },
+ {
+  "title_zh": "智利学生抗议（“智利之冬”）",
+  "title_en": "2011 Chilean Student Protests",
+  "year": 2011,
+  "country": "智利",
+  "query": "2011年智利学生抗议 罢课游行 免费教育 警民冲突 群众反应",
+  "theme": "youth_crisis"
+ },
+ {
+  "title_zh": "占领华尔街",
+  "title_en": "Occupy Wall Street",
+  "year": 2011,
+  "country": "美国",
+  "query": "2011年占领华尔街 青年失业 祖科蒂公园 抗议集会 逮捕",
+  "theme": "youth_crisis"
+ },
+ {
+  "title_zh": "土耳其加济公园抗议",
+  "title_en": "Gezi Park Protests",
+  "year": 2013,
+  "country": "土耳其",
+  "query": "2013年土耳其加济公园抗议 学生环保抗议 伊斯坦布尔 塔克西姆广场 警民冲突",
+  "theme": "youth_crisis"
+ },
+ {
+  "title_zh": "1858年布拉德福德糖果砒霜中毒事件",
+  "title_en": "1858 Bradford Sweets Poisoning",
+  "year": 1858,
+  "country": "英国",
+  "query": "1858 Bradford sweets poisoning arsenic public panic protest boycott",
+  "theme": "food_safety"
+ },
+ {
+  "title_zh": "1863年里士满面包暴动",
+  "title_en": "Richmond Bread Riot",
+  "year": 1863,
+  "country": "美国",
+  "query": "1863 Richmond bread riot women food prices protest looting",
+  "theme": "food_safety"
+ },
+ {
+  "title_zh": "1902年纽约犹太洁食肉类抵制运动",
+  "title_en": "New York Kosher Meat Boycott",
+  "year": 1902,
+  "country": "美国",
+  "query": "1902 New York kosher meat boycott women protest arrests",
+  "theme": "food_safety"
+ },
+ {
+  "title_zh": "1918年日本米骚动",
+  "title_en": "Rice Riots",
+  "year": 1918,
+  "country": "日本",
+  "query": "1918 Japan rice riots food prices protest riot",
+  "theme": "food_safety"
+ },
+ {
+  "title_zh": "1955年森永砒霜奶粉中毒事件",
+  "title_en": "Morinaga Arsenic Milk Poisoning",
+  "year": 1955,
+  "country": "日本",
+  "query": "1955 Morinaga arsenic milk poisoning parents protest boycott",
+  "theme": "food_safety"
+ },
+ {
+  "title_zh": "1959年美国蔓越莓恐慌",
+  "title_en": "1959 Cranberry Scare",
+  "year": 1959,
+  "country": "美国",
+  "query": "1959 cranberry scare consumer boycott Thanksgiving panic",
+  "theme": "food_safety"
+ },
+ {
+  "title_zh": "1968年水俣病认定与拒食鱼产品行动",
+  "title_en": "Minamata Disease Recognition and Fish Boycott",
+  "year": 1968,
+  "country": "日本",
+  "query": "1968 Minamata disease fish boycott consumer protest",
+  "theme": "food_safety"
+ },
+ {
+  "title_zh": "1973年美国肉类抵制运动",
+  "title_en": "1973 U.S. Meat Boycott",
+  "year": 1973,
+  "country": "美国",
+  "query": "1973 meat boycott housewives protest food prices",
+  "theme": "food_safety"
+ },
+ {
+  "title_zh": "1981年西班牙毒油综合征事件",
+  "title_en": "Toxic Oil Syndrome",
+  "year": 1981,
+  "country": "西班牙",
+  "query": "1981 toxic oil syndrome Spain protests consumer panic",
+  "theme": "food_safety"
+ },
+ {
+  "title_zh": "1985年奥地利葡萄酒防冻剂丑闻",
+  "title_en": "Austrian Wine Scandal",
+  "year": 1985,
+  "country": "奥地利",
+  "query": "1985 Austrian wine scandal consumer boycott exports collapse",
+  "theme": "food_safety"
+ },
+ {
+  "title_zh": "1986年切尔诺贝利事故后欧洲食品抵制",
+  "title_en": "Chernobyl Food Contamination Boycotts",
+  "year": 1986,
+  "country": "苏联/欧洲多国",
+  "query": "1986 Chernobyl food contamination consumer boycott milk vegetables panic",
+  "theme": "food_safety"
+ },
+ {
+  "title_zh": "1988年智利葡萄氰化物恐慌",
+  "title_en": "Chilean Grape Cyanide Scare",
+  "year": 1988,
+  "country": "美国/智利",
+  "query": "1988 Chilean grape cyanide scare consumer boycott protest",
+  "theme": "food_safety"
+ },
+ {
+  "title_zh": "1996年英国疯牛病危机与牛肉抵制",
+  "title_en": "UK BSE Crisis",
+  "year": 1996,
+  "country": "英国",
+  "query": "1996 UK BSE mad cow consumer boycott beef protest",
+  "theme": "food_safety"
+ },
+ {
+  "title_zh": "1999年比利时二噁英危机",
+  "title_en": "Belgian Dioxin Crisis",
+  "year": 1999,
+  "country": "比利时",
+  "query": "1999 Belgian dioxin crisis consumer boycott chicken eggs protest",
+  "theme": "food_safety"
+ },
+ {
+  "title_zh": "2000年雪印牛奶中毒事件",
+  "title_en": "Snow Brand Milk Poisoning",
+  "year": 2000,
+  "country": "日本",
+  "query": "2000 Snow Brand milk poisoning consumer boycott protest",
+  "theme": "food_safety"
+ },
+ {
+  "title_zh": "2004年阜阳劣质奶粉“大头娃娃”事件",
+  "title_en": "Fuyang Fake Infant Formula Scandal",
+  "year": 2004,
+  "country": "中国",
+  "query": "2004 阜阳 劣质奶粉 大头娃娃 家长 抗议 抵制 恐慌",
+  "theme": "food_safety"
+ },
+ {
+  "title_zh": "2007年墨西哥玉米饼危机抗议",
+  "title_en": "Mexican Tortilla Crisis Protests",
+  "year": 2007,
+  "country": "墨西哥",
+  "query": "2007 Mexico tortilla crisis protests food prices boycott",
+  "theme": "food_safety"
+ },
+ {
+  "title_zh": "2011年德国大肠杆菌疫情与蔬菜抵制",
+  "title_en": "German E. coli O104:H4 Outbreak",
+  "year": 2011,
+  "country": "德国",
+  "query": "2011 German E. coli outbreak consumer boycott cucumbers panic",
+  "theme": "food_safety"
+ },
+ {
+  "title_zh": "法国里昂丝织工人起义",
+  "title_en": "First Canut Revolt",
+  "year": 1831,
+  "country": "法国",
+  "query": "1831年 法国里昂 丝织工人起义 机器竞争 失业 罢工 街垒",
+  "theme": "tech_unemployment"
+ },
+ {
+  "title_zh": "西里西亚织工起义",
+  "title_en": "Silesian Weavers' Uprising",
+  "year": 1844,
+  "country": "普鲁士（德国）",
+  "query": "1844年 西里西亚织工起义 手工织工 机器 失业 起义",
+  "theme": "tech_unemployment"
+ },
+ {
+  "title_zh": "美国林恩制鞋工人罢工",
+  "title_en": "Lynn Shoemakers' Strike",
+  "year": 1860,
+  "country": "美国",
+  "query": "1860年 美国林恩 制鞋工人罢工 缝纫机 工资 罢工 游行",
+  "theme": "tech_unemployment"
+ },
+ {
+  "title_zh": "美国霍姆斯特德钢铁工人罢工",
+  "title_en": "Homestead Strike",
+  "year": 1892,
+  "country": "美国",
+  "query": "1892年 霍姆斯特德罢工 钢铁工人 新技术 工资削减 武装冲突",
+  "theme": "tech_unemployment"
+ },
+ {
+  "title_zh": "美国劳伦斯纺织工人罢工",
+  "title_en": "Lawrence Textile Strike (Bread and Roses)",
+  "year": 1912,
+  "country": "美国",
+  "query": "1912年 劳伦斯纺织工人罢工 新机器 工资削减 罢工 游行",
+  "theme": "tech_unemployment"
+ },
+ {
+  "title_zh": "美国帕特森丝绸工人罢工",
+  "title_en": "Paterson Silk Strike",
+  "year": 1913,
+  "country": "美国",
+  "query": "1913年 帕特森丝绸工人罢工 新织机 工资 罢工 集会",
+  "theme": "tech_unemployment"
+ },
+ {
+  "title_zh": "美国加斯托尼亚纺织工人罢工",
+  "title_en": "Gastonia Strike (Loray Mill Strike)",
+  "year": 1929,
+  "country": "美国",
+  "query": "1929年 加斯托尼亚纺织工人罢工 新机器 工资削减 罢工 暴力",
+  "theme": "tech_unemployment"
+ },
+ {
+  "title_zh": "美国福特饥饿游行",
+  "title_en": "Ford Hunger March",
+  "year": 1932,
+  "country": "美国",
+  "query": "1932年 福特饥饿游行 底特律 失业 请愿 警察开枪",
+  "theme": "tech_unemployment"
+ },
+ {
+  "title_zh": "美国技术统治运动集会",
+  "title_en": "Technocracy Movement Rallies",
+  "year": 1932,
+  "country": "美国",
+  "query": "1932年 技术统治运动 集会 技术失业 恐慌",
+  "theme": "tech_unemployment"
+ },
+ {
+  "title_zh": "美国弗林特静坐罢工",
+  "title_en": "Flint Sit-Down Strike",
+  "year": 1936,
+  "country": "美国",
+  "query": "1936年 弗林特静坐罢工 通用汽车 生产线速度 静坐",
+  "theme": "tech_unemployment"
+ },
+ {
+  "title_zh": "英国码头工人反对集装箱化罢工",
+  "title_en": "UK Dockers' Strike against Containerization",
+  "year": 1970,
+  "country": "英国",
+  "query": "1970年 英国码头工人罢工 集装箱化 失业 罢工 堵路",
+  "theme": "tech_unemployment"
+ },
+ {
+  "title_zh": "美国纽约报业罢工",
+  "title_en": "New York Newspaper Strike",
+  "year": 1978,
+  "country": "美国",
+  "query": "1978年 纽约报业罢工 计算机排版 印刷工人 罢工",
+  "theme": "tech_unemployment"
+ },
+ {
+  "title_zh": "英国矿工大罢工",
+  "title_en": "UK Miners' Strike",
+  "year": 1984,
+  "country": "英国",
+  "query": "1984年 英国矿工罢工 关闭矿井 自动化 失业 罢工 冲突",
+  "theme": "tech_unemployment"
+ },
+ {
+  "title_zh": "英国沃平报业纠纷",
+  "title_en": "Wapping Dispute",
+  "year": 1986,
+  "country": "英国",
+  "query": "1986年 沃平报业纠纷 印刷工人 计算机排版 罢工 暴力冲突",
+  "theme": "tech_unemployment"
+ },
+ {
+  "title_zh": "英国利物浦码头工人争议",
+  "title_en": "Liverpool Dockers' Dispute",
+  "year": 1995,
+  "country": "英国",
+  "query": "1995年 利物浦码头工人罢工 裁员 自动化 罢工 抗议",
+  "theme": "tech_unemployment"
+ },
+ {
+  "title_zh": "全球出租车司机抗议Uber",
+  "title_en": "Taxi Drivers' Protests against Uber",
+  "year": 2015,
+  "country": "全球（法国等多国）",
+  "query": "2015年 出租车司机抗议Uber 网约车 失业 堵路 罢工",
+  "theme": "tech_unemployment"
+ },
+ {
+  "title_zh": "美国好莱坞编剧罢工",
+  "title_en": "WGA Strike",
+  "year": 2023,
+  "country": "美国",
+  "query": "2023年 好莱坞编剧罢工 AI 失业 罢工 集会",
+  "theme": "tech_unemployment"
+ },
+ {
+  "title_zh": "美国东海岸码头工人罢工",
+  "title_en": "ILA Strike",
+  "year": 2024,
+  "country": "美国",
+  "query": "2024年 美国东海岸码头工人罢工 自动化 失业 罢工 囤积",
+  "theme": "tech_unemployment"
+ }
+]

@@ -1,0 +1,100 @@
+{
+  "themes": [
+    {
+      "key": "tech_unemployment",
+      "name_zh": "技术性失业恐慌",
+      "name_en": "Technological Unemployment",
+      "domain": "economic",
+      "keywords_zh": ["技术性失业", "机器取代工人", "自动化", "工业革命", "工人破坏机器", "卢德运动", "人工智能取代"],
+      "keywords_en": ["Luddite", "technological unemployment", "automation anxiety", "machine breaking", "displaced workers"]
+    },
+    {
+      "key": "asset_bubble",
+      "name_zh": "资产泡沫与挤兑",
+      "name_en": "Asset Bubbles & Bank Runs",
+      "domain": "economic",
+      "keywords_zh": ["金融危机", "银行挤兑", "泡沫破裂", "股市崩盘", "房地产泡沫", "金融恐慌"],
+      "keywords_en": ["bank run", "financial panic", "stock market crash", "bubble burst", "real estate bubble", "Panic of 1907"]
+    },
+    {
+      "key": "trust_collapse",
+      "name_zh": "公共信任崩塌与抵制",
+      "name_en": "Public Trust Collapse & Boycott",
+      "domain": "social",
+      "keywords_zh": ["信任危机", "抵制", "食品安全", "丑闻", "公众愤怒", "罢市", "拒买"],
+      "keywords_en": ["consumer boycott", "public trust crisis", "food safety scandal", "corporate scandal", "public outrage"]
+    },
+    {
+      "key": "economic_refuge",
+      "name_zh": "经济下行期的体制避险",
+      "name_en": "Refuge in Stability During Downturns",
+      "domain": "social",
+      "keywords_zh": ["考公热", "公务员考试", "铁饭碗", "就业形势", "下岗再就业", "体制内", "稳定就业"],
+      "keywords_en": ["civil service exam surge", "job security", "public sector employment", "economic downturn career choice"]
+    },
+    {
+      "key": "labor_protest",
+      "name_zh": "劳工抗议与罢工",
+      "name_en": "Labor Protests & Strikes",
+      "domain": "social",
+      "keywords_zh": ["罢工", "工人运动", "示威", "抗议", "工会", "劳工权益", "拖欠工资"],
+      "keywords_en": ["strike", "labor movement", "workers protest", "union", "wage arrears", "labor rights"]
+    },
+    {
+      "key": "housing_land",
+      "name_zh": "土地与住房矛盾",
+      "name_en": "Housing & Land Conflicts",
+      "domain": "social",
+      "keywords_zh": ["拆迁", "征地", "房价", "住房", "钉子户", "土地纠纷", "租房"],
+      "keywords_en": ["housing crisis", "land dispute", "eviction", "demolition protest", "rent strike", "property price"]
+    },
+    {
+      "key": "inflation_hoarding",
+      "name_zh": "通胀与抢购囤积",
+      "name_en": "Inflation & Panic Buying",
+      "domain": "economic",
+      "keywords_zh": ["通货膨胀", "抢购", "囤积", "物资短缺", "物价飞涨", "挤兑", "限购"],
+      "keywords_en": ["inflation", "panic buying", "hoarding", "shortage", "price surge", "rationing"]
+    },
+    {
+      "key": "immigration_identity",
+      "name_zh": "移民与身份焦虑",
+      "name_en": "Immigration & Identity Anxiety",
+      "domain": "social",
+      "keywords_zh": ["移民", "排外", "民族主义", "身份焦虑", "外来人口", "本地人", "文化冲突"],
+      "keywords_en": ["immigration", "nativism", "xenophobia", "identity anxiety", "cultural conflict", "anti-immigrant"]
+    },
+    {
+      "key": "info_manipulation",
+      "name_zh": "舆论操控与谣言传播",
+      "name_en": "Information Manipulation & Rumor",
+      "domain": "social",
+      "keywords_zh": ["谣言", "舆论", "媒体操控", "假新闻", "信息疫情", "宣传战", "删帖"],
+      "keywords_en": ["rumor", "propaganda", "fake news", "information warfare", "media manipulation", "censorship"]
+    },
+    {
+      "key": "public_health",
+      "name_zh": "疫情与公共卫生恐慌",
+      "name_en": "Epidemics & Public Health Panic",
+      "domain": "social",
+      "keywords_zh": ["疫情", "瘟疫", "传染病", "隔离", "恐慌", "抢药", "疫苗接种"],
+      "keywords_en": ["epidemic", "plague", "pandemic", "quarantine", "public health panic", "vaccination resistance"]
+    },
+    {
+      "key": "youth_crisis",
+      "name_zh": "青年困境与代际冲突",
+      "name_en": "Youth Crisis & Generational Conflict",
+      "domain": "social",
+      "keywords_zh": ["青年失业", "躺平", "内卷", "大学生就业", "代际冲突", "啃老", "毕业即失业"],
+      "keywords_en": ["youth unemployment", "NEET", "generation gap", "graduate unemployment", "lying flat", "involution"]
+    },
+    {
+      "key": "food_safety",
+      "name_zh": "食品安全与消费抵制",
+      "name_en": "Food Safety & Consumer Boycott",
+      "domain": "social",
+      "keywords_zh": ["食品安全", "三聚氰胺", "毒奶粉", "地沟油", "消费抵制", "食品丑闻", "召回"],
+      "keywords_en": ["food safety", "melamine", "tainted milk", "food scandal", "consumer boycott", "product recall"]
+    }
+  ]
+}
